@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-03T08:00:10.343650",
-  "n": 76,
+  "updated": "2026-12-03T14:00:07.755772",
+  "n": 75,
   "bedtime": {
-    "recommended_norm": 6.725,
-    "recommended_label": "12:44 AM",
+    "recommended_norm": 6.9,
+    "recommended_label": "12:54 AM",
     "kind": "earlier-is-better",
     "monotonic_earlier_better": true,
-    "ci_label": "12:23 AM \u2013 1:08 AM",
+    "ci_label": "12:26 AM \u2013 1:10 AM",
     "median_label": "2:49 AM",
-    "pct10_label": "12:44 AM",
-    "pct90_label": "4:30 AM",
+    "pct10_label": "12:54 AM",
+    "pct90_label": "4:32 AM",
     "stats": {
       "sleep_score": {
         "kind": "linear",
-        "cv_r2": -0.108,
-        "r": -0.19,
-        "p": 0.1095,
-        "per_hour_earlier": 1.18
+        "cv_r2": -0.112,
+        "r": -0.21,
+        "p": 0.0735,
+        "per_hour_earlier": 1.38
       },
       "sleep_hours": {
         "kind": "linear",
-        "cv_r2": 0.022,
-        "r": -0.36,
-        "p": 0.0014,
-        "per_hour_earlier": 0.3
+        "cv_r2": 0.046,
+        "r": -0.37,
+        "p": 0.0013,
+        "per_hour_earlier": 0.32
       },
       "battery": {
         "kind": "linear",
-        "cv_r2": -0.126,
-        "r": -0.23,
-        "p": 0.0417,
-        "per_hour_earlier": 1.92
+        "cv_r2": -0.064,
+        "r": -0.24,
+        "p": 0.0389,
+        "per_hour_earlier": 2.05
       }
     },
     "pred_at_recommended": {
-      "sleep_score": 78.5,
+      "sleep_score": 78.6,
       "sleep_hours": 7.4,
-      "battery": 82.8
+      "battery": 82.7
     },
     "pred_at_median": {
-      "sleep_score": 76.0,
+      "sleep_score": 75.9,
       "sleep_hours": 6.8,
       "battery": 78.8
     }
@@ -48,11 +48,11 @@
     "effect_r": {
       "prior_day_load": {
         "sleep_score": 0.11,
-        "sleep_hours": 0.16,
+        "sleep_hours": 0.17,
         "battery": -0.03
       },
       "weekly_frequency": {
-        "sleep_score": 0.02,
+        "sleep_score": 0.01,
         "sleep_hours": 0.01,
         "battery": -0.01
       }
