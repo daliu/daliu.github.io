@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:00:08.487305",
+  "updated": "2026-12-05T09:15:53.722138",
   "date_range": {
     "start": "2026-01-12",
     "end": "2026-12-05",
@@ -61,11 +61,11 @@
       "sample_size": 38
     },
     "Sat": {
-      "battery": 32.0,
-      "stress": 30.4,
+      "battery": 31.7,
+      "stress": 30.5,
       "sleep_score": 71.4,
       "sleep_hours": 6.5,
-      "steps": 10793.1,
+      "steps": 10793.6,
       "sample_size": 33
     }
   },
@@ -78,8 +78,8 @@
       "sample_size": 105
     },
     "light": {
-      "battery": 40.0,
-      "battery_delta": 0.3,
+      "battery": 39.9,
+      "battery_delta": 0.2,
       "stress": 26.4,
       "sleep": 75.8,
       "sample_size": 61
@@ -112,19 +112,19 @@
     "exercise": {
       "+1d": {
         "battery": 37.5,
-        "battery_delta": -3.5,
+        "battery_delta": -3.4,
         "stress": 28.6,
         "sample_size": 83
       },
       "+2d": {
         "battery": 37.0,
-        "battery_delta": -4.2,
+        "battery_delta": -4.1,
         "stress": 27.1,
         "sample_size": 83
       },
       "+3d": {
-        "battery": 38.9,
-        "battery_delta": -1.4,
+        "battery": 38.8,
+        "battery_delta": -1.5,
         "stress": 27.1,
         "sample_size": 83
       }
@@ -132,7 +132,7 @@
     "high_steps": {
       "+1d": {
         "battery": 38.5,
-        "battery_delta": -1.5,
+        "battery_delta": -1.4,
         "stress": 28.0,
         "sample_size": 25
       },
@@ -144,7 +144,7 @@
       },
       "+3d": {
         "battery": 43.0,
-        "battery_delta": 3.5,
+        "battery_delta": 3.6,
         "stress": 26.2,
         "sample_size": 25
       }
@@ -152,7 +152,7 @@
     "sleep_great": {
       "+1d": {
         "battery": 41.3,
-        "battery_delta": 1.8,
+        "battery_delta": 1.9,
         "stress": 28.0,
         "sample_size": 46
       },
@@ -164,7 +164,7 @@
       },
       "+3d": {
         "battery": 37.4,
-        "battery_delta": -3.0,
+        "battery_delta": -2.9,
         "stress": 29.2,
         "sample_size": 46
       }
@@ -184,7 +184,7 @@
       },
       "+3d": {
         "battery": 36.2,
-        "battery_delta": -3.8,
+        "battery_delta": -3.7,
         "stress": 36.4,
         "sample_size": 10
       }
@@ -192,7 +192,7 @@
   },
   "exercise_streaks": {
     "no_streak": {
-      "battery": 40.9,
+      "battery": 40.8,
       "stress": 28.0,
       "sample_size": 166
     },
@@ -219,8 +219,8 @@
       "sample_size": 46
     },
     "good": {
-      "next_day_battery": 41.7,
-      "next_day_stress": 27.4,
+      "next_day_battery": 41.6,
+      "next_day_stress": 27.5,
       "sample_size": 121
     },
     "fair": {
@@ -237,7 +237,7 @@
   "insights": [
     {
       "type": "day_of_week",
-      "text": "Weds have 11 more body battery than Sats on average",
+      "text": "Weds have 12 more body battery than Sats on average",
       "impact": "positive"
     },
     {
@@ -247,7 +247,7 @@
     },
     {
       "type": "exercise_recovery",
-      "text": "Active days (10K+ steps) lower next-day battery by 3.5",
+      "text": "Active days (10K+ steps) lower next-day battery by 3.4",
       "impact": "negative"
     }
   ]
