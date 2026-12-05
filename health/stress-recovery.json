@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:00:15.243599-08:00",
+  "updated": "2026-12-04T21:00:17.024725-08:00",
   "window_days": 90,
   "date_range": {
     "start": "2026-09-06",
@@ -7,8 +7,8 @@
     "days_with_data": 83
   },
   "intraday": {
-    "n_episodes": 293,
-    "n_observed": 291,
+    "n_episodes": 295,
+    "n_observed": 293,
     "episodes_per_day": 3.3,
     "days_with_data": 83,
     "median_peak": 81,
@@ -20,85 +20,85 @@
       "within_120min_pct": 85,
       "to_rest_median_min": 10
     },
-    "half_life_min": 2,
+    "half_life_min": 3,
     "decay_curve": [
       {
         "t": -30,
-        "mean": 41.4,
+        "mean": 41.3,
         "sem": 1.18,
-        "n": 188
+        "n": 189
       },
       {
         "t": -27,
         "mean": 44.2,
-        "sem": 1.21,
-        "n": 190
+        "sem": 1.2,
+        "n": 192
       },
       {
         "t": -24,
-        "mean": 43.4,
-        "sem": 1.16,
-        "n": 187
+        "mean": 43.6,
+        "sem": 1.15,
+        "n": 189
       },
       {
         "t": -21,
-        "mean": 45.0,
+        "mean": 45.2,
         "sem": 1.14,
-        "n": 186
+        "n": 188
       },
       {
         "t": -18,
-        "mean": 45.5,
-        "sem": 1.13,
-        "n": 191
+        "mean": 45.7,
+        "sem": 1.12,
+        "n": 193
       },
       {
         "t": -15,
-        "mean": 47.0,
+        "mean": 47.1,
+        "sem": 1.11,
+        "n": 184
+      },
+      {
+        "t": -12,
+        "mean": 49.7,
         "sem": 1.11,
         "n": 182
       },
       {
-        "t": -12,
-        "mean": 49.6,
-        "sem": 1.11,
-        "n": 180
-      },
-      {
         "t": -9,
-        "mean": 50.0,
-        "sem": 1.18,
-        "n": 168
+        "mean": 49.9,
+        "sem": 1.17,
+        "n": 170
       },
       {
         "t": -6,
-        "mean": 51.5,
-        "sem": 1.16,
-        "n": 165
+        "mean": 51.6,
+        "sem": 1.15,
+        "n": 167
       },
       {
         "t": -3,
-        "mean": 57.8,
-        "sem": 0.98,
-        "n": 163
+        "mean": 57.9,
+        "sem": 0.97,
+        "n": 165
       },
       {
         "t": 0,
-        "mean": 80.6,
+        "mean": 80.5,
         "sem": 0.27,
-        "n": 239
+        "n": 241
       },
       {
         "t": 3,
-        "mean": 60.2,
-        "sem": 1.12,
-        "n": 168
+        "mean": 60.3,
+        "sem": 1.11,
+        "n": 169
       },
       {
         "t": 6,
         "mean": 53.5,
-        "sem": 1.31,
-        "n": 173
+        "sem": 1.3,
+        "n": 174
       },
       {
         "t": 9,
@@ -126,129 +126,129 @@
       },
       {
         "t": 21,
-        "mean": 51.6,
-        "sem": 1.33,
-        "n": 178
+        "mean": 51.7,
+        "sem": 1.34,
+        "n": 179
       },
       {
         "t": 24,
+        "mean": 49.5,
+        "sem": 1.33,
+        "n": 180
+      },
+      {
+        "t": 27,
         "mean": 49.6,
         "sem": 1.33,
         "n": 179
       },
       {
-        "t": 27,
-        "mean": 49.5,
-        "sem": 1.33,
-        "n": 178
-      },
-      {
         "t": 30,
         "mean": 50.3,
-        "sem": 1.39,
-        "n": 183
+        "sem": 1.38,
+        "n": 184
       },
       {
         "t": 33,
-        "mean": 50.9,
-        "sem": 1.41,
-        "n": 188
+        "mean": 51.1,
+        "sem": 1.4,
+        "n": 190
       },
       {
         "t": 36,
-        "mean": 50.5,
-        "sem": 1.29,
-        "n": 197
+        "mean": 50.6,
+        "sem": 1.28,
+        "n": 199
       },
       {
         "t": 39,
-        "mean": 50.2,
-        "sem": 1.37,
-        "n": 185
+        "mean": 50.3,
+        "sem": 1.36,
+        "n": 187
       },
       {
         "t": 42,
-        "mean": 50.0,
+        "mean": 50.2,
         "sem": 1.29,
-        "n": 197
+        "n": 199
       },
       {
         "t": 45,
-        "mean": 49.9,
+        "mean": 50.1,
         "sem": 1.38,
-        "n": 186
+        "n": 188
       },
       {
         "t": 48,
-        "mean": 48.9,
+        "mean": 49.0,
         "sem": 1.32,
-        "n": 181
+        "n": 182
       },
       {
         "t": 51,
         "mean": 49.2,
-        "sem": 1.37,
-        "n": 183
+        "sem": 1.35,
+        "n": 185
       },
       {
         "t": 54,
-        "mean": 48.7,
+        "mean": 48.9,
         "sem": 1.38,
-        "n": 197
+        "n": 199
       },
       {
         "t": 57,
         "mean": 49.7,
-        "sem": 1.36,
-        "n": 195
+        "sem": 1.35,
+        "n": 196
       },
       {
         "t": 60,
-        "mean": 49.5,
+        "mean": 49.4,
         "sem": 1.5,
-        "n": 182
+        "n": 183
       },
       {
         "t": 63,
         "mean": 49.3,
-        "sem": 1.45,
-        "n": 190
+        "sem": 1.44,
+        "n": 191
       },
       {
         "t": 66,
         "mean": 49.0,
-        "sem": 1.47,
-        "n": 188
+        "sem": 1.46,
+        "n": 189
       },
       {
         "t": 69,
         "mean": 50.0,
         "sem": 1.42,
-        "n": 188
+        "n": 189
       },
       {
         "t": 72,
-        "mean": 49.6,
+        "mean": 49.7,
         "sem": 1.52,
-        "n": 185
+        "n": 186
       },
       {
         "t": 75,
-        "mean": 48.8,
-        "sem": 1.44,
-        "n": 187
+        "mean": 48.9,
+        "sem": 1.43,
+        "n": 188
       },
       {
         "t": 78,
         "mean": 49.3,
-        "sem": 1.49,
-        "n": 183
+        "sem": 1.48,
+        "n": 184
       },
       {
         "t": 81,
         "mean": 49.2,
-        "sem": 1.51,
-        "n": 178
+        "sem": 1.5,
+        "n": 179
       },
       {
         "t": 84,
@@ -258,15 +258,15 @@
       },
       {
         "t": 87,
-        "mean": 48.8,
+        "mean": 49.0,
         "sem": 1.49,
-        "n": 188
+        "n": 189
       },
       {
         "t": 90,
-        "mean": 48.0,
+        "mean": 47.9,
         "sem": 1.36,
-        "n": 190
+        "n": 191
       },
       {
         "t": 93,
@@ -276,9 +276,9 @@
       },
       {
         "t": 96,
-        "mean": 46.1,
+        "mean": 46.0,
         "sem": 1.44,
-        "n": 182
+        "n": 183
       },
       {
         "t": 99,
@@ -302,31 +302,31 @@
         "t": 108,
         "mean": 47.9,
         "sem": 1.48,
-        "n": 183
+        "n": 184
       },
       {
         "t": 111,
         "mean": 46.1,
-        "sem": 1.52,
-        "n": 186
+        "sem": 1.51,
+        "n": 187
       },
       {
         "t": 114,
         "mean": 46.9,
         "sem": 1.47,
-        "n": 180
+        "n": 181
       },
       {
         "t": 117,
-        "mean": 46.0,
-        "sem": 1.45,
-        "n": 195
+        "mean": 45.9,
+        "sem": 1.44,
+        "n": 196
       },
       {
         "t": 120,
-        "mean": 45.7,
-        "sem": 1.4,
-        "n": 191
+        "mean": 45.6,
+        "sem": 1.39,
+        "n": 192
       }
     ],
     "settle_hist": [
@@ -344,7 +344,7 @@
       },
       {
         "bin": 45,
-        "count": 21
+        "count": 23
       },
       {
         "bin": 60,
@@ -599,11 +599,11 @@
   "insights": [
     {
       "impact": "positive",
-      "text": "A high-stress peak fades fast: median <strong>27 min</strong> to settle, <strong>73%</strong> of 291 episodes gone within an hour."
+      "text": "A high-stress peak fades fast: median <strong>27 min</strong> to settle, <strong>73%</strong> of 293 episodes gone within an hour."
     },
     {
       "impact": "neutral",
-      "text": "Peak-aligned, stress decays with a <strong>~2-min half-life</strong> back to baseline \u2014 no elevated plateau once the peak passes."
+      "text": "Peak-aligned, stress decays with a <strong>~3-min half-life</strong> back to baseline \u2014 no elevated plateau once the peak passes."
     },
     {
       "impact": "positive",
