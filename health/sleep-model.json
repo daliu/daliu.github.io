@@ -1,59 +1,59 @@
 {
-  "updated": "2026-12-05T09:16:21.120747",
-  "n": 76,
+  "updated": "2026-12-05T14:00:07.861858",
+  "n": 75,
   "bedtime": {
-    "recommended_norm": 6.908,
-    "recommended_label": "12:54 AM",
+    "recommended_norm": 6.697,
+    "recommended_label": "12:42 AM",
     "kind": "earlier-is-better",
     "monotonic_earlier_better": true,
-    "ci_label": "12:26 AM \u2013 1:11 AM",
-    "median_label": "2:45 AM",
-    "pct10_label": "12:54 AM",
-    "pct90_label": "4:30 AM",
+    "ci_label": "12:21 AM \u2013 1:08 AM",
+    "median_label": "2:49 AM",
+    "pct10_label": "12:42 AM",
+    "pct90_label": "4:32 AM",
     "stats": {
       "sleep_score": {
         "kind": "linear",
-        "cv_r2": -0.085,
-        "r": -0.23,
-        "p": 0.0445,
-        "per_hour_earlier": 1.53
+        "cv_r2": -0.111,
+        "r": -0.24,
+        "p": 0.0392,
+        "per_hour_earlier": 1.52
       },
       "sleep_hours": {
         "kind": "linear",
-        "cv_r2": 0.025,
-        "r": -0.38,
-        "p": 0.0007,
+        "cv_r2": 0.064,
+        "r": -0.4,
+        "p": 0.0004,
         "per_hour_earlier": 0.33
       },
       "battery": {
         "kind": "linear",
-        "cv_r2": -0.093,
-        "r": -0.22,
-        "p": 0.054,
-        "per_hour_earlier": 1.93
+        "cv_r2": -0.097,
+        "r": -0.2,
+        "p": 0.0894,
+        "per_hour_earlier": 1.67
       }
     },
     "pred_at_recommended": {
       "sleep_score": 78.8,
       "sleep_hours": 7.4,
-      "battery": 81.9
+      "battery": 81.7
     },
     "pred_at_median": {
-      "sleep_score": 76.0,
-      "sleep_hours": 6.8,
-      "battery": 78.4
+      "sleep_score": 75.6,
+      "sleep_hours": 6.7,
+      "battery": 78.2
     }
   },
   "exercise": {
     "effect_r": {
       "prior_day_load": {
-        "sleep_score": 0.11,
+        "sleep_score": 0.12,
         "sleep_hours": 0.17,
         "battery": -0.01
       },
       "weekly_frequency": {
         "sleep_score": 0.01,
-        "sleep_hours": 0.02,
+        "sleep_hours": 0.01,
         "battery": 0.01
       }
     },
