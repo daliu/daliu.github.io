@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T05:00:19.201014+00:00",
+  "generated_at": "2026-12-06T16:00:14.557759+00:00",
   "deploy": {
     "latest_commit": {
-      "hash": "0e937cdb",
-      "date": "2026-12-05T14:00:13-08:00",
-      "message": "Update health data 2026-12-05 14:00"
+      "hash": "ffaaaba4",
+      "date": "2026-12-06T14:55:45+00:00",
+      "message": "Update analytics data 2026-12-06"
     },
     "branch": "master"
   },
@@ -25,13 +25,13 @@
       "url": "/health/",
       "schedule": "8 AM, 2 PM, 9 PM PT (3\u00d7/day)",
       "data": {
-        "updated": "2026-12-05T21:00:05.497054",
+        "updated": "2026-12-06T08:00:04.343071",
         "date_range": null
       },
       "last_commit": {
-        "hash": "0e937cdb",
-        "date": "2026-12-05T14:00:13-08:00",
-        "message": "Update health data 2026-12-05 14:00"
+        "hash": "5ae35e31",
+        "date": "2026-12-06T06:40:03-08:00",
+        "message": "health: refresh calendar density 2026-12-06 06:40"
       }
     },
     "knowledge_graph": {
@@ -54,16 +54,31 @@
       "url": "/analytics/",
       "schedule": "Daily at 6 AM UTC (GitHub Actions)",
       "data": {
-        "updated": "2026-12-05T14:56:52Z"
+        "updated": "2026-12-06T14:55:44Z"
       },
       "last_commit": {
-        "hash": "aad7f70f",
-        "date": "2026-12-05T14:56:52+00:00",
-        "message": "Update analytics data 2026-12-05"
+        "hash": "ffaaaba4",
+        "date": "2026-12-06T14:55:45+00:00",
+        "message": "Update analytics data 2026-12-06"
       }
     }
   },
   "recent_commits": [
+    {
+      "hash": "ffaaaba4",
+      "date": "2026-12-06T14:55:45+00:00",
+      "message": "Update analytics data 2026-12-06"
+    },
+    {
+      "hash": "5ae35e31",
+      "date": "2026-12-06T06:40:03-08:00",
+      "message": "health: refresh calendar density 2026-12-06 06:40"
+    },
+    {
+      "hash": "3f8ef6d9",
+      "date": "2026-12-05T21:00:19-08:00",
+      "message": "Update health data 2026-12-05 21:00"
+    },
     {
       "hash": "0e937cdb",
       "date": "2026-12-05T14:00:13-08:00",
@@ -148,21 +163,6 @@
       "hash": "44e03ae8",
       "date": "2026-12-03T08:00:20-08:00",
       "message": "Update health data 2026-12-03 08:00"
-    },
-    {
-      "hash": "8d5a6f33",
-      "date": "2026-12-03T07:01:22-08:00",
-      "message": "social: 2026-12-03 MoneySignals deck (4 cards)"
-    },
-    {
-      "hash": "b64676ab",
-      "date": "2026-12-03T06:40:07-08:00",
-      "message": "health: refresh calendar density 2026-12-03 06:40"
-    },
-    {
-      "hash": "1b6f4346",
-      "date": "2026-12-03T05:35:02-05:00",
-      "message": "blog: 2026-12-03 \u2014 Research evidence and economic schedules"
     }
   ]
 }
