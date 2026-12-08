@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-07T14:00:03.416649",
+  "updated": "2026-12-07T21:00:05.728984",
   "daily": [
     {
       "date": "2026-09-09",
-      "avg_body_battery": 22.0,
+      "avg_body_battery": 33.0,
       "min_body_battery": 5,
       "max_body_battery": 52,
-      "avg_stress": 42.0,
-      "total_steps": 11950,
+      "avg_stress": 46.0,
+      "total_steps": 361,
       "sleep_score": 51,
       "sleep_hours": 8.53,
-      "hrv_weekly": 68,
-      "hrv_last_night": 67,
+      "hrv_weekly": 66,
+      "hrv_last_night": 53,
       "hrv_status": "BALANCED",
-      "resting_hr": 46,
+      "resting_hr": 49,
       "sleep_start": "00:57",
       "sleep_end": "11:05",
-      "active_calories": 1033.0,
-      "intensity_minutes": 18,
-      "vigorous_minutes": 75,
-      "distance_meters": 11190.0,
+      "active_calories": 19.0,
+      "intensity_minutes": 0,
+      "vigorous_minutes": 0,
+      "distance_meters": 304.0,
       "rest_stress_pct": 64.47,
       "low_stress_pct": 23.89,
       "medium_stress_pct": 28.57,
       "high_stress_pct": 25.71,
       "bb_charged": 47,
-      "bb_drained": 31,
+      "bb_drained": 0,
       "bb_at_wake": 52,
-      "sedentary_seconds": 57074
+      "sedentary_seconds": 33592
     },
     {
       "date": "2026-09-10",
@@ -2268,6 +2268,34 @@
       "bb_drained": 34,
       "bb_at_wake": 77,
       "sedentary_seconds": 19570
+    },
+    {
+      "date": "2026-12-08",
+      "avg_body_battery": 16.0,
+      "min_body_battery": 16,
+      "max_body_battery": 79,
+      "avg_stress": 39.0,
+      "total_steps": 2490,
+      "sleep_score": 79,
+      "sleep_hours": 8.57,
+      "hrv_weekly": 62,
+      "hrv_last_night": 54,
+      "hrv_status": "LOW",
+      "resting_hr": 50,
+      "sleep_start": "21:49",
+      "sleep_end": "06:40",
+      "active_calories": 36.0,
+      "intensity_minutes": 0,
+      "vigorous_minutes": 0,
+      "distance_meters": 2096.0,
+      "rest_stress_pct": 40.03,
+      "low_stress_pct": 16.57,
+      "medium_stress_pct": 19.59,
+      "high_stress_pct": 10.79,
+      "bb_charged": 50,
+      "bb_drained": 63,
+      "bb_at_wake": 77,
+      "sedentary_seconds": 44482
     }
   ],
   "hr_zones": {
@@ -2280,15 +2308,6 @@
     "days": 90
   },
   "hourly": [
-    {
-      "timestamp": "2026-12-01 04:02:56",
-      "body_battery_current": 27,
-      "resting_hr": 43,
-      "stress_avg": 30,
-      "steps": 2575,
-      "sleep_score": 70,
-      "hrv_weekly_avg": 73
-    },
     {
       "timestamp": "2026-12-01 16:29:43",
       "body_battery_current": 57,
@@ -2574,6 +2593,15 @@
       "resting_hr": 49,
       "stress_avg": 18,
       "steps": 50,
+      "sleep_score": 79,
+      "hrv_weekly_avg": 62
+    },
+    {
+      "timestamp": "2026-12-08 03:52:19",
+      "body_battery_current": 16,
+      "resting_hr": 50,
+      "stress_avg": 39,
+      "steps": 2490,
       "sleep_score": 79,
       "hrv_weekly_avg": 62
     }
