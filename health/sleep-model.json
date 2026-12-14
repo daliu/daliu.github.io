@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-11T21:00:07.689951",
+  "updated": "2026-12-13T21:00:06.778671",
   "n": 76,
   "bedtime": {
-    "recommended_norm": 6.35,
-    "recommended_label": "12:21 AM",
+    "recommended_norm": 6.258,
+    "recommended_label": "12:15 AM",
     "kind": "earlier-is-better",
     "monotonic_earlier_better": true,
-    "ci_label": "11:14 PM \u2013 12:57 AM",
-    "median_label": "2:36 AM",
-    "pct10_label": "12:21 AM",
-    "pct90_label": "4:06 AM",
+    "ci_label": "11:14 PM \u2013 12:39 AM",
+    "median_label": "2:30 AM",
+    "pct10_label": "12:15 AM",
+    "pct90_label": "4:00 AM",
     "stats": {
       "sleep_score": {
         "kind": "linear",
-        "cv_r2": -0.082,
+        "cv_r2": -0.109,
         "r": -0.2,
-        "p": 0.0824,
-        "per_hour_earlier": 1.18
+        "p": 0.0876,
+        "per_hour_earlier": 1.17
       },
       "sleep_hours": {
         "kind": "linear",
-        "cv_r2": 0.063,
-        "r": -0.41,
-        "p": 0.0002,
-        "per_hour_earlier": 0.34
+        "cv_r2": 0.115,
+        "r": -0.46,
+        "p": 0.0,
+        "per_hour_earlier": 0.37
       },
       "battery": {
         "kind": "linear",
-        "cv_r2": -0.138,
-        "r": -0.01,
-        "p": 0.9596,
-        "per_hour_earlier": 0.05
+        "cv_r2": -0.124,
+        "r": 0.01,
+        "p": 0.8994,
+        "per_hour_earlier": -0.12
       }
     },
     "pred_at_recommended": {
-      "sleep_score": 78.8,
+      "sleep_score": 79.0,
       "sleep_hours": 7.5,
-      "battery": 79.3
+      "battery": 78.1
     },
     "pred_at_median": {
-      "sleep_score": 76.2,
+      "sleep_score": 76.4,
       "sleep_hours": 6.7,
-      "battery": 79.2
+      "battery": 78.4
     }
   },
   "exercise": {
     "effect_r": {
       "prior_day_load": {
-        "sleep_score": 0.25,
-        "sleep_hours": 0.21,
-        "battery": 0.09
+        "sleep_score": 0.24,
+        "sleep_hours": 0.24,
+        "battery": 0.11
       },
       "weekly_frequency": {
-        "sleep_score": 0.13,
-        "sleep_hours": -0.01,
-        "battery": 0.14
+        "sleep_score": 0.11,
+        "sleep_hours": -0.09,
+        "battery": 0.13
       }
     },
     "typical_weekly_freq": 2,
