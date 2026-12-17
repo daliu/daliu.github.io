@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T16:00:14.695090+00:00",
+  "generated_at": "2026-12-17T05:00:16.032886+00:00",
   "deploy": {
     "latest_commit": {
-      "hash": "88323438",
-      "date": "2026-12-16T07:01:15-08:00",
-      "message": "social: 2026-12-16 MoneySignals deck (3 cards)"
+      "hash": "5ba0df7d",
+      "date": "2026-12-16T16:30:30+00:00",
+      "message": "Update analytics data 2026-12-16"
     },
     "branch": "master"
   },
@@ -25,13 +25,13 @@
       "url": "/health/",
       "schedule": "8 AM, 2 PM, 9 PM PT (3\u00d7/day)",
       "data": {
-        "updated": "2026-12-16T08:00:04.154652",
+        "updated": "2026-12-16T21:00:04.771793",
         "date_range": null
       },
       "last_commit": {
-        "hash": "ac6657e6",
-        "date": "2026-12-16T06:40:06-08:00",
-        "message": "health: refresh calendar density 2026-12-16 06:40"
+        "hash": "42b6702d",
+        "date": "2026-12-16T08:00:14-08:00",
+        "message": "Update health data 2026-12-16 08:00"
       }
     },
     "knowledge_graph": {
@@ -54,16 +54,26 @@
       "url": "/analytics/",
       "schedule": "Daily at 6 AM UTC (GitHub Actions)",
       "data": {
-        "updated": "2026-12-16T01:46:05Z"
+        "updated": "2026-12-16T16:30:30Z"
       },
       "last_commit": {
-        "hash": "5fc69aae",
-        "date": "2026-12-16T01:46:05+00:00",
+        "hash": "5ba0df7d",
+        "date": "2026-12-16T16:30:30+00:00",
         "message": "Update analytics data 2026-12-16"
       }
     }
   },
   "recent_commits": [
+    {
+      "hash": "5ba0df7d",
+      "date": "2026-12-16T16:30:30+00:00",
+      "message": "Update analytics data 2026-12-16"
+    },
+    {
+      "hash": "42b6702d",
+      "date": "2026-12-16T08:00:14-08:00",
+      "message": "Update health data 2026-12-16 08:00"
+    },
     {
       "hash": "88323438",
       "date": "2026-12-16T07:01:15-08:00",
@@ -153,16 +163,6 @@
       "hash": "7301fb64",
       "date": "2026-12-14T08:00:16-08:00",
       "message": "Update health data 2026-12-14 08:00"
-    },
-    {
-      "hash": "4d5437a2",
-      "date": "2026-12-14T07:01:14-08:00",
-      "message": "social: 2026-12-14 MoneySignals deck (3 cards)"
-    },
-    {
-      "hash": "8292667d",
-      "date": "2026-12-14T06:40:05-08:00",
-      "message": "health: refresh calendar density 2026-12-14 06:40"
     }
   ]
 }
