@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T05:00:17.520481+00:00",
+  "generated_at": "2026-12-25T04:04:41.904483+00:00",
   "deploy": {
     "latest_commit": {
-      "hash": "4be0d140",
-      "date": "2026-12-18T14:00:17-08:00",
-      "message": "Update health data 2026-12-18 14:00"
+      "hash": "8dcea19e",
+      "date": "2026-12-24T12:59:06+00:00",
+      "message": "Update analytics data 2026-12-24"
     },
     "branch": "master"
   },
@@ -13,11 +13,11 @@
       "name": "AutoTrader Daily",
       "url": "/autotrader/daily/",
       "schedule": "5:30 AM ET on weekdays",
-      "page_count": 217,
+      "page_count": 221,
       "last_commit": {
-        "hash": "5c452223",
-        "date": "2026-12-18T12:51:49-08:00",
-        "message": "social: 2026-12-18 MoneySignals deck (4 cards)"
+        "hash": "4b565435",
+        "date": "2026-12-24T05:35:47-05:00",
+        "message": "daily: 2026-12-24 market update"
       }
     },
     "health_dashboard": {
@@ -25,13 +25,13 @@
       "url": "/health/",
       "schedule": "8 AM, 2 PM, 9 PM PT (3\u00d7/day)",
       "data": {
-        "updated": "2026-12-18T21:00:06.933594",
+        "updated": "2026-12-24T20:04:39.887970",
         "date_range": null
       },
       "last_commit": {
-        "hash": "4be0d140",
-        "date": "2026-12-18T14:00:17-08:00",
-        "message": "Update health data 2026-12-18 14:00"
+        "hash": "ba347c68",
+        "date": "2026-12-19T06:40:05-08:00",
+        "message": "health: refresh calendar density 2026-12-19 06:40"
       }
     },
     "knowledge_graph": {
@@ -54,16 +54,96 @@
       "url": "/analytics/",
       "schedule": "Daily at 6 AM UTC (GitHub Actions)",
       "data": {
-        "updated": "2026-12-18T11:48:31Z"
+        "updated": "2026-12-24T12:59:06Z"
       },
       "last_commit": {
-        "hash": "eb80a84c",
-        "date": "2026-12-18T11:48:31+00:00",
-        "message": "Update analytics data 2026-12-18"
+        "hash": "8dcea19e",
+        "date": "2026-12-24T12:59:06+00:00",
+        "message": "Update analytics data 2026-12-24"
       }
     }
   },
   "recent_commits": [
+    {
+      "hash": "8dcea19e",
+      "date": "2026-12-24T12:59:06+00:00",
+      "message": "Update analytics data 2026-12-24"
+    },
+    {
+      "hash": "4fd58d28",
+      "date": "2026-12-24T05:35:55-05:00",
+      "message": "blog: 2026-12-24 \u2014 Research evidence and economic schedules"
+    },
+    {
+      "hash": "4b565435",
+      "date": "2026-12-24T05:35:47-05:00",
+      "message": "daily: 2026-12-24 market update"
+    },
+    {
+      "hash": "b59f9fd7",
+      "date": "2026-12-23T12:54:51+00:00",
+      "message": "Update analytics data 2026-12-23"
+    },
+    {
+      "hash": "15c97dae",
+      "date": "2026-12-23T05:35:59-05:00",
+      "message": "blog: 2026-12-23 \u2014 Research evidence and economic schedules"
+    },
+    {
+      "hash": "54196496",
+      "date": "2026-12-23T05:35:53-05:00",
+      "message": "daily: 2026-12-23 market update"
+    },
+    {
+      "hash": "038bc4d3",
+      "date": "2026-12-22T13:14:30+00:00",
+      "message": "Update analytics data 2026-12-22"
+    },
+    {
+      "hash": "0e5f8315",
+      "date": "2026-12-22T05:36:29-05:00",
+      "message": "blog: 2026-12-22 \u2014 Research evidence and economic schedules"
+    },
+    {
+      "hash": "d9f11d14",
+      "date": "2026-12-22T05:36:22-05:00",
+      "message": "daily: 2026-12-22 market update"
+    },
+    {
+      "hash": "b31c867c",
+      "date": "2026-12-21T13:52:57+00:00",
+      "message": "Update analytics data 2026-12-21"
+    },
+    {
+      "hash": "4069e7e6",
+      "date": "2026-12-21T05:37:19-05:00",
+      "message": "blog: 2026-12-21 \u2014 Research evidence and economic schedules"
+    },
+    {
+      "hash": "793791ba",
+      "date": "2026-12-21T05:37:15-05:00",
+      "message": "daily: 2026-12-21 market update"
+    },
+    {
+      "hash": "a7f77706",
+      "date": "2026-12-20T11:25:25+00:00",
+      "message": "Update analytics data 2026-12-20"
+    },
+    {
+      "hash": "ba347c68",
+      "date": "2026-12-19T06:40:05-08:00",
+      "message": "health: refresh calendar density 2026-12-19 06:40"
+    },
+    {
+      "hash": "00222086",
+      "date": "2026-12-19T11:16:00+00:00",
+      "message": "Update analytics data 2026-12-19"
+    },
+    {
+      "hash": "3b77d9cb",
+      "date": "2026-12-18T21:00:17-08:00",
+      "message": "Update health data 2026-12-18 21:00"
+    },
     {
       "hash": "4be0d140",
       "date": "2026-12-18T14:00:17-08:00",
@@ -83,86 +163,6 @@
       "hash": "0802cc8e",
       "date": "2026-12-18T05:35:52-05:00",
       "message": "blog: 2026-12-18 \u2014 Research evidence and economic schedules"
-    },
-    {
-      "hash": "ebdaa1e0",
-      "date": "2026-12-18T05:35:45-05:00",
-      "message": "daily: 2026-12-18 market update"
-    },
-    {
-      "hash": "9572065e",
-      "date": "2026-12-17T12:07:52+00:00",
-      "message": "Update analytics data 2026-12-17"
-    },
-    {
-      "hash": "a42b64a5",
-      "date": "2026-12-17T05:36:40-05:00",
-      "message": "blog: 2026-12-17 \u2014 Research evidence and economic schedules"
-    },
-    {
-      "hash": "82d6b361",
-      "date": "2026-12-17T05:36:35-05:00",
-      "message": "daily: 2026-12-17 market update"
-    },
-    {
-      "hash": "d37632ae",
-      "date": "2026-12-16T21:00:16-08:00",
-      "message": "Update health data 2026-12-16 21:00"
-    },
-    {
-      "hash": "5ba0df7d",
-      "date": "2026-12-16T16:30:30+00:00",
-      "message": "Update analytics data 2026-12-16"
-    },
-    {
-      "hash": "42b6702d",
-      "date": "2026-12-16T08:00:14-08:00",
-      "message": "Update health data 2026-12-16 08:00"
-    },
-    {
-      "hash": "88323438",
-      "date": "2026-12-16T07:01:15-08:00",
-      "message": "social: 2026-12-16 MoneySignals deck (3 cards)"
-    },
-    {
-      "hash": "ac6657e6",
-      "date": "2026-12-16T06:40:06-08:00",
-      "message": "health: refresh calendar density 2026-12-16 06:40"
-    },
-    {
-      "hash": "3978ee1e",
-      "date": "2026-12-16T05:36:49-05:00",
-      "message": "blog: 2026-12-16 \u2014 Research evidence and economic schedules"
-    },
-    {
-      "hash": "f004b1e5",
-      "date": "2026-12-16T05:36:45-05:00",
-      "message": "daily: 2026-12-16 market update"
-    },
-    {
-      "hash": "2450ed5e",
-      "date": "2026-12-15T21:00:15-08:00",
-      "message": "Update health data 2026-12-15 21:00"
-    },
-    {
-      "hash": "5fc69aae",
-      "date": "2026-12-16T01:46:05+00:00",
-      "message": "Update analytics data 2026-12-16"
-    },
-    {
-      "hash": "ba70d34e",
-      "date": "2026-12-15T14:00:16-08:00",
-      "message": "Update health data 2026-12-15 14:00"
-    },
-    {
-      "hash": "2e0dfa5f",
-      "date": "2026-12-15T12:31:38-08:00",
-      "message": "social: 2026-12-15 MoneySignals deck (3 cards)"
-    },
-    {
-      "hash": "3f5be828",
-      "date": "2026-12-15T08:00:14-08:00",
-      "message": "Update health data 2026-12-15 08:00"
     }
   ]
 }
