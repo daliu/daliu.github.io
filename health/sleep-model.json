@@ -1,47 +1,47 @@
 {
-  "updated": "2026-12-24T20:04:46.384158",
-  "n": 70,
+  "updated": "2026-12-24T21:00:08.039842",
+  "n": 71,
   "bedtime": {
-    "recommended_norm": 6.11,
-    "recommended_label": "12:07 AM",
+    "recommended_norm": 6.2,
+    "recommended_label": "12:12 AM",
     "kind": "earlier-is-better",
     "monotonic_earlier_better": true,
-    "ci_label": "11:10 PM \u2013 12:35 AM",
-    "median_label": "1:55 AM",
-    "pct10_label": "12:07 AM",
-    "pct90_label": "3:55 AM",
+    "ci_label": "11:10 PM \u2013 12:36 AM",
+    "median_label": "1:56 AM",
+    "pct10_label": "12:12 AM",
+    "pct90_label": "3:58 AM",
     "stats": {
       "sleep_score": {
         "kind": "linear",
-        "cv_r2": -0.048,
-        "r": -0.28,
-        "p": 0.0202,
-        "per_hour_earlier": 1.59
+        "cv_r2": -0.022,
+        "r": -0.34,
+        "p": 0.0034,
+        "per_hour_earlier": 1.96
       },
       "sleep_hours": {
         "kind": "linear",
-        "cv_r2": 0.193,
-        "r": -0.55,
+        "cv_r2": 0.254,
+        "r": -0.59,
         "p": 0.0,
-        "per_hour_earlier": 0.44
+        "per_hour_earlier": 0.46
       },
       "battery": {
         "kind": "linear",
         "cv_r2": -0.174,
-        "r": -0.01,
-        "p": 0.9513,
-        "per_hour_earlier": 0.07
+        "r": -0.02,
+        "p": 0.861,
+        "per_hour_earlier": 0.18
       }
     },
     "pred_at_recommended": {
-      "sleep_score": 79.0,
+      "sleep_score": 79.3,
       "sleep_hours": 7.7,
-      "battery": 75.6
+      "battery": 75.7
     },
     "pred_at_median": {
-      "sleep_score": 76.1,
+      "sleep_score": 75.9,
       "sleep_hours": 6.9,
-      "battery": 75.5
+      "battery": 75.4
     }
   },
   "exercise": {
@@ -52,9 +52,9 @@
         "battery": 0.11
       },
       "weekly_frequency": {
-        "sleep_score": -0.08,
-        "sleep_hours": -0.28,
-        "battery": 0.17
+        "sleep_score": -0.03,
+        "sleep_hours": -0.23,
+        "battery": 0.18
       }
     },
     "typical_weekly_freq": 1,
