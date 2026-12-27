@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T14:00:13.168384-08:00",
+  "updated": "2026-12-26T21:00:14.507054-08:00",
   "window_days": 90,
   "date_range": {
     "start": "2026-09-28",
@@ -7,15 +7,15 @@
     "days_with_data": 83
   },
   "intraday": {
-    "n_episodes": 305,
-    "n_observed": 300,
+    "n_episodes": 306,
+    "n_observed": 301,
     "episodes_per_day": 3.4,
     "days_with_data": 83,
     "median_peak": 81,
     "settle": {
-      "median_min": 28,
+      "median_min": 27,
       "p75_min": 72,
-      "p90_min": 178,
+      "p90_min": 177,
       "within_60min_pct": 71,
       "within_120min_pct": 84,
       "to_rest_median_min": 12
@@ -332,7 +332,7 @@
     "settle_hist": [
       {
         "bin": 0,
-        "count": 98
+        "count": 99
       },
       {
         "bin": 15,
@@ -599,7 +599,7 @@
   "insights": [
     {
       "impact": "positive",
-      "text": "A high-stress peak fades fast: median <strong>28 min</strong> to settle, <strong>71%</strong> of 300 episodes gone within an hour."
+      "text": "A high-stress peak fades fast: median <strong>27 min</strong> to settle, <strong>71%</strong> of 301 episodes gone within an hour."
     },
     {
       "impact": "neutral",
