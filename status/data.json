@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-27T05:00:14.589189+00:00",
+  "generated_at": "2026-12-27T16:00:13.323170+00:00",
   "deploy": {
     "latest_commit": {
-      "hash": "8049fb85",
-      "date": "2026-12-26T14:00:13-08:00",
-      "message": "Update health data 2026-12-26 14:00"
+      "hash": "7da3063d",
+      "date": "2026-12-27T06:40:03-08:00",
+      "message": "health: refresh calendar density 2026-12-27 06:40"
     },
     "branch": "master"
   },
@@ -25,13 +25,13 @@
       "url": "/health/",
       "schedule": "8 AM, 2 PM, 9 PM PT (3\u00d7/day)",
       "data": {
-        "updated": "2026-12-26T21:00:05.438423",
+        "updated": "2026-12-27T08:00:04.618965",
         "date_range": null
       },
       "last_commit": {
-        "hash": "8049fb85",
-        "date": "2026-12-26T14:00:13-08:00",
-        "message": "Update health data 2026-12-26 14:00"
+        "hash": "7da3063d",
+        "date": "2026-12-27T06:40:03-08:00",
+        "message": "health: refresh calendar density 2026-12-27 06:40"
       }
     },
     "knowledge_graph": {
@@ -54,16 +54,31 @@
       "url": "/analytics/",
       "schedule": "Daily at 6 AM UTC (GitHub Actions)",
       "data": {
-        "updated": "2026-12-26T12:10:14Z"
+        "updated": "2026-12-27T12:24:42Z"
       },
       "last_commit": {
-        "hash": "bd669019",
-        "date": "2026-12-26T12:10:15+00:00",
-        "message": "Update analytics data 2026-12-26"
+        "hash": "28a8ade2",
+        "date": "2026-12-27T12:24:42+00:00",
+        "message": "Update analytics data 2026-12-27"
       }
     }
   },
   "recent_commits": [
+    {
+      "hash": "7da3063d",
+      "date": "2026-12-27T06:40:03-08:00",
+      "message": "health: refresh calendar density 2026-12-27 06:40"
+    },
+    {
+      "hash": "28a8ade2",
+      "date": "2026-12-27T12:24:42+00:00",
+      "message": "Update analytics data 2026-12-27"
+    },
+    {
+      "hash": "e3d28d7b",
+      "date": "2026-12-26T21:00:14-08:00",
+      "message": "Update health data 2026-12-26 21:00"
+    },
     {
       "hash": "8049fb85",
       "date": "2026-12-26T14:00:13-08:00",
@@ -148,21 +163,6 @@
       "hash": "ea263c35",
       "date": "2026-12-24T20:04:42-08:00",
       "message": "Update knowledge graph + system status + now data 2026-12-24"
-    },
-    {
-      "hash": "8dcea19e",
-      "date": "2026-12-24T12:59:06+00:00",
-      "message": "Update analytics data 2026-12-24"
-    },
-    {
-      "hash": "4fd58d28",
-      "date": "2026-12-24T05:35:55-05:00",
-      "message": "blog: 2026-12-24 \u2014 Research evidence and economic schedules"
-    },
-    {
-      "hash": "4b565435",
-      "date": "2026-12-24T05:35:47-05:00",
-      "message": "daily: 2026-12-24 market update"
     }
   ]
 }
