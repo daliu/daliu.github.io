@@ -12,10 +12,9 @@ permissions:
 jobs:
   update-analytics:
     runs-on: ubuntu-latest
-    # Hoisted to job level so the `if:` gates below can actually see it.
-    # A step-level env var is NOT available to that same step's `if:`.
+    # Only the fetch step needs the credentials themselves.
     env:
-      GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+      HAS_GA4_CREDENTIALS: ${{ secrets.GA4_CREDENTIALS_JSON != '' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -24,17 +23,17 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        if: env.GA4_PROPERTY_ID != ''
+        if: env.HAS_GA4_CREDENTIALS == 'true'
         run: pip install 'google-analytics-data>=0.18,<0.19' 'google-auth>=2.29,<3'
 
       - name: Fetch GA4 data
-        if: env.GA4_PROPERTY_ID != ''
+        if: env.HAS_GA4_CREDENTIALS == 'true'
         env:
           GA4_CREDENTIALS_JSON: ${{ secrets.GA4_CREDENTIALS_JSON }}
         run: python scripts/fetch_analytics.py
 
       - name: Validate data.json is not empty
-        if: env.GA4_PROPERTY_ID != ''
+        if: env.HAS_GA4_CREDENTIALS == 'true'
         run: |
           if [ ! -s analytics/data.json ]; then
             echo "ERROR: data.json is empty or missing after fetch"
@@ -44,7 +43,7 @@ jobs:
           python -c "import json; d=json.load(open('analytics/data.json')); assert 'daily' in d, 'Missing daily key'"
 
       - name: Commit and push
-        if: env.GA4_PROPERTY_ID != ''
+        if: env.HAS_GA4_CREDENTIALS == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -52,8 +51,8 @@ jobs:
           git diff --cached --quiet || (git commit -m "Update analytics data $(date -u +%Y-%m-%d)" && git pull --rebase && git push)
 
       - name: Skip notice (secrets not configured)
-        if: env.GA4_PROPERTY_ID == ''
-        run: echo "Skipping analytics update — GA4_PROPERTY_ID secret is not configured."
+        if: env.HAS_GA4_CREDENTIALS != 'true'
+        run: echo "::warning::Skipping analytics update — GA4_CREDENTIALS_JSON secret is not configured."
 
       - name: Create issue on failure
         if: failure()

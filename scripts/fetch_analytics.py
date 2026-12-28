@@ -2,8 +2,7 @@
 """Fetch GA4 analytics data and write to analytics/data.json.
 
 Uses the Google Analytics Data API v1.
-Requires environment variables:
-  GA4_PROPERTY_ID: numeric GA4 property ID
+Requires environment variable:
   GA4_CREDENTIALS_JSON: JSON string of service account credentials
 """
 
@@ -34,9 +33,8 @@ GEOCODE_CACHE_PATH = os.path.join(SCRIPT_DIR, "geocode_cache.json")
 
 SCOPES = ["https://www.googleapis.com/auth/analytics.readonly"]
 
-# Only this site's own traffic is published here. The GA4 property behind
-# GA4_PROPERTY_ID has at times been the MoneySignals one, whose traffic is
-# private, so every report is limited to this hostname.
+# Pin the public site's property and limit every report to its hostname.
+SITE_PROPERTY_ID = "530194999"
 SITE_HOSTNAME = "daliu.github.io"
 
 # Windows (in days) each section is computed over. Surfaced in data.json so the
@@ -411,13 +409,9 @@ def characterize_spikes(client, property_id, anomalies, skip_dates, cap=6):
     return out
 
 
-def main():
-    property_id = os.environ["GA4_PROPERTY_ID"]
-    client = get_client()
-
-    end_date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    start_date = (datetime.now(timezone.utc) - timedelta(days=MAIN_WINDOW_DAYS - 1)).strftime("%Y-%m-%d")
-    date_range = (start_date, end_date)
+def fetch_site_analytics(client, date_range):
+    property_id = SITE_PROPERTY_ID
+    start_date, end_date = date_range
     date_range_30d = (
         (datetime.now(timezone.utc) - timedelta(days=HOURLY_WINDOW_DAYS - 1)).strftime("%Y-%m-%d"),
         end_date,
@@ -445,6 +439,26 @@ def main():
             "bounce_rate": round(float(row.metric_values[5].value), 4),
             "engaged_sessions": int(row.metric_values[6].value),
         })
+
+    source = {"property_id": property_id, "hostname": SITE_HOSTNAME}
+    if not daily:
+        previous = load_json(OUTPUT_PATH, {})
+        if (isinstance(previous, dict) and previous.get("site_source") == source
+                and previous.get("site_status") in ("ok", "stale")
+                and previous.get("daily") and previous.get("site_updated")):
+            print(f"::warning::No {SITE_HOSTNAME} rows in the {MAIN_WINDOW_DAYS}-day report. "
+                  f"Keeping site data from {previous['site_updated']}.")
+            previous["site_status"] = "stale"
+            return previous
+        print(f"::warning::No {SITE_HOSTNAME} rows in the {MAIN_WINDOW_DAYS}-day report. "
+              "No verified site snapshot available.")
+        return {
+            "site_source": source,
+            "site_status": "empty",
+            "site_updated": None,
+            "date_range": {"start": start_date, "end": end_date},
+            "daily": [],
+        }
 
     # Compute totals
     total_users = sum(d["users"] for d in daily)
@@ -788,21 +802,18 @@ def main():
     merged = sorted(manual + auto_events, key=lambda e: e.get("date", ""))
     events = compute_event_impact(daily, merged)
 
-    from countermeasure_analytics import fetch_game_analytics
-    game_statistics = fetch_game_analytics(client, date_range)
-
     # Build output
     output = {
-        "countermeasure": game_statistics,
-        "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "site_source": source,
+        "site_status": "ok",
         "date_range": {"start": start_date, "end": end_date},
         "windows": {
             "main_days": MAIN_WINDOW_DAYS,
             "hourly_days": HOURLY_WINDOW_DAYS,
         },
         "data_span": {
-            "start": daily[0]["date"] if daily else start_date,
-            "end": daily[-1]["date"] if daily else end_date,
+            "start": daily[0]["date"],
+            "end": daily[-1]["date"],
             "days_with_data": len(daily),
         },
         "totals": {
@@ -831,11 +842,6 @@ def main():
         "events": events,
     }
 
-    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
-    with open(OUTPUT_PATH, "w") as f:
-        json.dump(output, f, indent=2)
-
-    print(f"Wrote analytics data to {OUTPUT_PATH}")
     print(f"  Date range: {start_date} to {end_date}")
     print(f"  Daily records: {len(daily)}")
     print(f"  Total users: {total_users}, pageviews: {total_pageviews}, engaged: {total_engaged}")
@@ -845,6 +851,26 @@ def main():
               f"est. {quality['est_human_users']} human users")
     print(f"  Geo points: {len(geo_points)}; anomalies: {len(trends.get('anomalies', []))}; "
           f"events: {len(events)}")
+    return output
+
+
+def main():
+    from countermeasure_analytics import fetch_game_analytics
+
+    client = get_client()
+    today = datetime.now(timezone.utc).date()
+    start = today - timedelta(days=MAIN_WINDOW_DAYS - 1)
+    date_range = (start.isoformat(), today.isoformat())
+    output = fetch_site_analytics(client, date_range)
+    output["countermeasure"] = fetch_game_analytics(client, date_range)
+    output["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    if output["site_status"] == "ok":
+        output["site_updated"] = output["updated"]
+
+    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
+    with open(OUTPUT_PATH, "w") as f:
+        json.dump(output, f, indent=2)
+    print(f"Wrote analytics data to {OUTPUT_PATH}")
 
 
 if __name__ == "__main__":
