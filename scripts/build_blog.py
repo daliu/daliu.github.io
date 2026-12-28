@@ -51,7 +51,7 @@ BLOG_DIR = os.path.join(REPO, "blog")
 SITEMAP_PATH = os.path.join(REPO, "sitemap.xml")
 
 SITE = "https://daliu.github.io"
-GA4_ID = "G-GR5Z815VXW"
+GA4_ID = "GT-WK5N6S6F"
 OG_IMAGE = f"{SITE}/images/og-card.png"
 
 BEGIN_MARK = "<!-- BEGIN auto:blog-index -->"

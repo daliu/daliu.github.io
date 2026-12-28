@@ -226,7 +226,7 @@ class TestGeneratePostPage:
         assert 'property="og:url" content="https://daliu.github.io/blog/welcome.html"' in self.html
 
     def test_branding(self):
-        assert "G-GR5Z815VXW" in self.html
+        assert "GT-WK5N6S6F" in self.html
         assert "favicon.svg" in self.html
         assert "#2f2f2f" in self.html
         assert "1abc9c" in self.html
