@@ -72,6 +72,7 @@
         .navbar-default .navbar-nav .dropdown-menu > li > a:focus { color: #1abc9c !important; background-color: #3a3a3a !important; }
         .navbar-default .navbar-nav .dropdown-menu .divider { background-color: #444; }
         .container { max-width: 1400px; margin: 0 auto; }
+        body > .container { max-width: min(100%, 1400px); }
         header {
             display: flex;
             justify-content: space-between;
@@ -119,7 +120,9 @@
             gap: 15px;
         }
         @media (max-width: 600px) {
-            .charts-grid { grid-template-columns: 1fr; }
+            header, .section-title { flex-direction: column; align-items: flex-start; }
+            .charts-grid { grid-template-columns: minmax(0, 1fr); }
+            .time-range-bar .time-range-btn { padding-inline: 10px; }
         }
         .chart-card {
             background: var(--card-bg);
@@ -207,6 +210,7 @@
             border-radius: 8px;
             padding: 20px;
             margin-bottom: 15px;
+            overflow-x: auto;
         }
         .full-card h2 {
             font-size: 1.3rem;
