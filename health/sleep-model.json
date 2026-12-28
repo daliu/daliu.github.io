@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-27T21:00:09.426394",
-  "n": 71,
+  "updated": "2026-12-28T14:00:56.869030",
+  "n": 70,
   "bedtime": {
-    "recommended_norm": 6.2,
-    "recommended_label": "12:12 AM",
+    "recommended_norm": 6.11,
+    "recommended_label": "12:07 AM",
     "kind": "earlier-is-better",
     "monotonic_earlier_better": true,
-    "ci_label": "11:10 PM \u2013 12:36 AM",
-    "median_label": "2:06 AM",
-    "pct10_label": "12:12 AM",
+    "ci_label": "11:10 PM \u2013 12:35 AM",
+    "median_label": "2:01 AM",
+    "pct10_label": "12:07 AM",
     "pct90_label": "3:58 AM",
     "stats": {
       "sleep_score": {
         "kind": "linear",
-        "cv_r2": -0.025,
+        "cv_r2": 0.007,
         "r": -0.36,
-        "p": 0.0019,
-        "per_hour_earlier": 2.14
+        "p": 0.0022,
+        "per_hour_earlier": 2.1
       },
       "sleep_hours": {
         "kind": "linear",
-        "cv_r2": 0.243,
+        "cv_r2": 0.24,
         "r": -0.59,
         "p": 0.0,
-        "per_hour_earlier": 0.48
+        "per_hour_earlier": 0.47
       },
       "battery": {
         "kind": "linear",
-        "cv_r2": -0.171,
-        "r": -0.04,
-        "p": 0.7366,
-        "per_hour_earlier": 0.35
+        "cv_r2": -0.18,
+        "r": -0.03,
+        "p": 0.7951,
+        "per_hour_earlier": 0.26
       }
     },
     "pred_at_recommended": {
-      "sleep_score": 78.8,
-      "sleep_hours": 7.6,
-      "battery": 75.4
+      "sleep_score": 78.9,
+      "sleep_hours": 7.7,
+      "battery": 75.2
     },
     "pred_at_median": {
-      "sleep_score": 74.7,
-      "sleep_hours": 6.7,
+      "sleep_score": 74.9,
+      "sleep_hours": 6.8,
       "battery": 74.7
     }
   },
@@ -52,9 +52,9 @@
         "battery": 0.05
       },
       "weekly_frequency": {
-        "sleep_score": -0.04,
-        "sleep_hours": -0.25,
-        "battery": 0.17
+        "sleep_score": -0.01,
+        "sleep_hours": -0.24,
+        "battery": 0.21
       }
     },
     "typical_weekly_freq": 1,
