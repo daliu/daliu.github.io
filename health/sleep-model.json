@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T14:00:08.571051",
+  "updated": "2026-12-27T21:00:09.426394",
   "n": 71,
   "bedtime": {
     "recommended_norm": 6.2,
@@ -7,54 +7,54 @@
     "kind": "earlier-is-better",
     "monotonic_earlier_better": true,
     "ci_label": "11:10 PM \u2013 12:36 AM",
-    "median_label": "1:56 AM",
+    "median_label": "2:06 AM",
     "pct10_label": "12:12 AM",
     "pct90_label": "3:58 AM",
     "stats": {
       "sleep_score": {
         "kind": "linear",
-        "cv_r2": -0.033,
-        "r": -0.35,
-        "p": 0.0031,
-        "per_hour_earlier": 2.06
+        "cv_r2": -0.025,
+        "r": -0.36,
+        "p": 0.0019,
+        "per_hour_earlier": 2.14
       },
       "sleep_hours": {
         "kind": "linear",
-        "cv_r2": 0.244,
-        "r": -0.58,
+        "cv_r2": 0.243,
+        "r": -0.59,
         "p": 0.0,
-        "per_hour_earlier": 0.47
+        "per_hour_earlier": 0.48
       },
       "battery": {
         "kind": "linear",
-        "cv_r2": -0.146,
-        "r": -0.03,
-        "p": 0.8256,
-        "per_hour_earlier": 0.23
+        "cv_r2": -0.171,
+        "r": -0.04,
+        "p": 0.7366,
+        "per_hour_earlier": 0.35
       }
     },
     "pred_at_recommended": {
-      "sleep_score": 78.9,
+      "sleep_score": 78.8,
       "sleep_hours": 7.6,
-      "battery": 75.5
+      "battery": 75.4
     },
     "pred_at_median": {
-      "sleep_score": 75.4,
-      "sleep_hours": 6.8,
-      "battery": 75.1
+      "sleep_score": 74.7,
+      "sleep_hours": 6.7,
+      "battery": 74.7
     }
   },
   "exercise": {
     "effect_r": {
       "prior_day_load": {
-        "sleep_score": 0.12,
-        "sleep_hours": 0.12,
-        "battery": 0.08
+        "sleep_score": 0.05,
+        "sleep_hours": 0.08,
+        "battery": 0.05
       },
       "weekly_frequency": {
-        "sleep_score": -0.01,
-        "sleep_hours": -0.24,
-        "battery": 0.18
+        "sleep_score": -0.04,
+        "sleep_hours": -0.25,
+        "battery": 0.17
       }
     },
     "typical_weekly_freq": 1,
