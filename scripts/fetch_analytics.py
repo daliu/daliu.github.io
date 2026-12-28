@@ -11,7 +11,7 @@ import os
 import time
 import urllib.parse
 import urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 
 from google.analytics.data_v1beta import BetaAnalyticsDataClient
 from google.analytics.data_v1beta.types import (
@@ -41,6 +41,7 @@ SITE_HOSTNAME = "daliu.github.io"
 # dashboard can label exactly what interval every breakdown covers.
 MAIN_WINDOW_DAYS = 90
 HOURLY_WINDOW_DAYS = 30
+HISTORY_LOOKBACK_DAYS = 365
 
 # Engagement-rate thresholds used to classify a country's traffic quality.
 # GA4 "engaged session" = lasted >10s, had a conversion, or had 2+ pageviews.
@@ -409,17 +410,10 @@ def characterize_spikes(client, property_id, anomalies, skip_dates, cap=6):
     return out
 
 
-def fetch_site_analytics(client, date_range):
-    property_id = SITE_PROPERTY_ID
-    start_date, end_date = date_range
-    date_range_30d = (
-        (datetime.now(timezone.utc) - timedelta(days=HOURLY_WINDOW_DAYS - 1)).strftime("%Y-%m-%d"),
-        end_date,
-    )
-
+def fetch_daily(client, date_range):
     # 1. Daily overview
     daily_resp = run_report(
-        client, property_id,
+        client, SITE_PROPERTY_ID,
         dimensions=["date"],
         metrics=["totalUsers", "sessions", "screenPageViews", "newUsers",
                  "averageSessionDuration", "bounceRate", "engagedSessions"],
@@ -440,25 +434,75 @@ def fetch_site_analytics(client, date_range):
             "engaged_sessions": int(row.metric_values[6].value),
         })
 
-    source = {"property_id": property_id, "hostname": SITE_HOSTNAME}
-    if not daily:
-        previous = load_json(OUTPUT_PATH, {})
-        if (isinstance(previous, dict) and previous.get("site_source") == source
-                and previous.get("site_status") in ("ok", "stale")
-                and previous.get("daily") and previous.get("site_updated")):
-            print(f"::warning::No {SITE_HOSTNAME} rows in the {MAIN_WINDOW_DAYS}-day report. "
-                  f"Keeping site data from {previous['site_updated']}.")
-            previous["site_status"] = "stale"
-            return previous
+    return daily
+
+
+def fetch_history(client, today):
+    """Find the latest older site day and report the 90 days ending there."""
+    oldest = today - timedelta(days=HISTORY_LOOKBACK_DAYS - 1)
+    newest = today - timedelta(days=MAIN_WINDOW_DAYS)
+    response = run_report(
+        client, SITE_PROPERTY_ID,
+        dimensions=["date"], metrics=["screenPageViews"],
+        date_range=(oldest.isoformat(), newest.isoformat()),
+        order_bys=[OrderBy(dimension=OrderBy.DimensionOrderBy(dimension_name="date"), desc=True)],
+        limit=1,
+    )
+    if not response.rows:
+        return None
+    last_day = date.fromisoformat(response.rows[0].dimension_values[0].value)
+    if not oldest <= last_day <= newest:
+        raise ValueError("Historical date outside requested range")
+    start = last_day - timedelta(days=MAIN_WINDOW_DAYS - 1)
+    date_range = (start.isoformat(), last_day.isoformat())
+    daily = fetch_daily(client, date_range)
+    if daily:
+        return build_site_snapshot(client, date_range, daily, "historical")
+    return None
+
+
+def fetch_site_analytics(client, date_range):
+    daily = fetch_daily(client, date_range)
+    if daily:
+        return build_site_snapshot(client, date_range, daily, "ok")
+
+    source = {"property_id": SITE_PROPERTY_ID, "hostname": SITE_HOSTNAME}
+    previous = load_json(OUTPUT_PATH, {})
+    if (isinstance(previous, dict) and previous.get("site_source") == source
+            and previous.get("site_status") in ("ok", "stale", "historical")
+            and previous.get("daily") and previous.get("site_updated")):
         print(f"::warning::No {SITE_HOSTNAME} rows in the {MAIN_WINDOW_DAYS}-day report. "
-              "No verified site snapshot available.")
-        return {
-            "site_source": source,
-            "site_status": "empty",
-            "site_updated": None,
-            "date_range": {"start": start_date, "end": end_date},
-            "daily": [],
-        }
+              f"Keeping site data from {previous['site_updated']}.")
+        if previous["site_status"] == "ok":
+            previous["site_status"] = "stale"
+        return previous
+
+    try:
+        historical = fetch_history(client, date.fromisoformat(date_range[1]))
+        if historical:
+            print(f"::warning::No recent {SITE_HOSTNAME} rows. "
+                  f"Using historical site data through {historical['date_range']['end']}.")
+            return historical
+    except Exception:
+        print(f"::warning::Could not recover historical data for {SITE_HOSTNAME}.")
+    print(f"::warning::No {SITE_HOSTNAME} rows in the {MAIN_WINDOW_DAYS}-day report. "
+          "No verified site snapshot available.")
+    return {
+        "site_source": source,
+        "site_status": "empty",
+        "site_updated": None,
+        "date_range": {"start": date_range[0], "end": date_range[1]},
+        "daily": [],
+    }
+
+
+def build_site_snapshot(client, date_range, daily, status):
+    property_id = SITE_PROPERTY_ID
+    start_date, end_date = date_range
+    date_range_30d = (
+        (date.fromisoformat(end_date) - timedelta(days=HOURLY_WINDOW_DAYS - 1)).isoformat(),
+        end_date,
+    )
 
     # Compute totals
     total_users = sum(d["users"] for d in daily)
@@ -804,8 +848,8 @@ def fetch_site_analytics(client, date_range):
 
     # Build output
     output = {
-        "site_source": source,
-        "site_status": "ok",
+        "site_source": {"property_id": property_id, "hostname": SITE_HOSTNAME},
+        "site_status": status,
         "date_range": {"start": start_date, "end": end_date},
         "windows": {
             "main_days": MAIN_WINDOW_DAYS,
@@ -864,7 +908,7 @@ def main():
     output = fetch_site_analytics(client, date_range)
     output["countermeasure"] = fetch_game_analytics(client, date_range)
     output["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    if output["site_status"] == "ok":
+    if "site_updated" not in output:
         output["site_updated"] = output["updated"]
 
     os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)

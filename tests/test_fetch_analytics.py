@@ -41,15 +41,26 @@ class SiteReportsTest(unittest.TestCase):
         self.exporter = fetch_analytics
         self.requests = []
 
-    def export(self, day, previous=None, views=0, game_events=0):
+    def export(self, day, previous=None, views=0, game_events=0, history=None):
+        self.requests.clear()
+
         def report(request):
             self.requests.append(request)
             rows = []
-            if [d.name for d in request.dimensions] == ["date"] and views:
-                rows.append(SimpleNamespace(
-                    dimension_values=[SimpleNamespace(value="20261201")],
-                    metric_values=[SimpleNamespace(value=str(v)) for v in (1, 1, views, 1, 5, 0, 1)],
-                ))
+            if [d.name for d in request.dimensions] == ["date"]:
+                end = request.date_ranges[0].end_date.replace("-", "")
+                if request.limit == 1 and history:
+                    if isinstance(history, Exception):
+                        raise history
+                    rows.append(SimpleNamespace(
+                        dimension_values=[SimpleNamespace(value=history)],
+                        metric_values=[SimpleNamespace(value="7")],
+                    ))
+                elif views or end == history:
+                    rows.append(SimpleNamespace(
+                        dimension_values=[SimpleNamespace(value=end)],
+                        metric_values=[SimpleNamespace(value=str(v)) for v in (1, 1, views or 7, 1, 5, 0, 1)],
+                    ))
             if not request.dimensions:
                 rows.append(SimpleNamespace(
                     dimension_values=[],
@@ -136,6 +147,47 @@ class SiteReportsTest(unittest.TestCase):
                 self.assertNotIn("totals", result)
                 self.assertEqual(result["countermeasure"]["events"], 4)
                 self.assertIn("::warning::", self.log)
+
+    def test_recover_older_site_window_then_reuse_until_fresh(self):
+        result = self.export(1, history="20260514", game_events=3)
+        self.assertEqual(result["site_status"], "historical")
+        self.assertEqual(result["site_updated"], result["updated"])
+        self.assertEqual(result["date_range"], {"start": "2026-02-14", "end": "2026-05-14"})
+        self.assertEqual(result["totals"]["total_pageviews"], 7)
+        self.assertEqual(result["countermeasure"]["date_range"]["end"], "2026-12-01")
+        self.assertIn("::warning::", self.log)
+        lookup = self.requests[1]
+        self.assertEqual(lookup.property, "properties/530194999")
+        host = lookup.dimension_filter.filter
+        self.assertEqual((host.field_name, host.string_filter.match_type, host.string_filter.value),
+                         ("hostName", "EXACT", "daliu.github.io"))
+        self.assertEqual([d.name for d in lookup.dimensions], ["date"])
+        self.assertEqual([m.name for m in lookup.metrics], ["screenPageViews"])
+        self.assertEqual(lookup.limit, 1)
+        self.assertTrue(lookup.order_bys[0].desc)
+        self.assertEqual(lookup.order_bys[0].dimension.dimension_name, "date")
+        self.assertEqual(lookup.date_ranges[0], SimpleNamespace(start_date="2025-12-02", end_date="2026-09-02"))
+        for request in self.requests[2:-5]:
+            period = request.date_ranges[0]
+            expected_start = "2026-04-15" if [d.name for d in request.dimensions] == ["hour"] else "2026-02-14"
+            self.assertEqual((period.start_date, period.end_date), (expected_start, "2026-05-14"))
+
+        retained = self.export(2, result, game_events=4)
+        self.assertEqual(len(self.requests), 6)
+        self.assertEqual(retained["site_status"], "historical")
+        self.assertEqual(retained["site_updated"], result["site_updated"])
+        self.assertEqual(retained["countermeasure"]["events"], 4)
+        fresh = self.export(3, retained, views=9)
+        self.assertEqual(fresh["site_status"], "ok")
+        self.assertEqual(fresh["site_updated"], fresh["updated"])
+        self.assertEqual(fresh["totals"]["total_pageviews"], 9)
+
+    def test_history_failure_keeps_game_and_hides_provider_details(self):
+        result = self.export(1, history=RuntimeError("private provider detail"), game_events=3)
+        self.assertEqual(result["site_status"], "empty")
+        self.assertEqual(result["countermeasure"]["events"], 3)
+        self.assertIn("::warning::", self.log)
+        self.assertNotIn("private provider detail", self.log)
 
 
 if __name__ == "__main__":
