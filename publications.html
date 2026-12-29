@@ -269,10 +269,10 @@
     <div class="pub-title">Weighted Multi-Expert Synthesis for High-Stakes Decision Support: A Multi-Agent LLM Framework with Dissent Preservation</div>
     <div class="pub-authors"><strong>David Liu</strong></div>
     <div class="pub-abstract">
-      We present Meta Council, a multi-agent LLM framework in which N expert agents&mdash;each with a unique professional persona and analytical framework&mdash;analyze queries in parallel, then a weighted synthesis step produces structured decision documents with confidence scores, dissent preservation, and risk matrices. Evaluated across 750+ benchmark runs spanning six domains and five models (3B to frontier-class), we find that weighted synthesis outperforms single-best selection by 29&ndash;58% on freetext tasks (p&lt;0.0001, d=2.16), that synthesis amplifies model quality non-linearly, and that the optimal aggregation method is domain-dependent.
+      How should a team weigh conflicting answers from AI agents? In the research behind <a href="https://meta-council.com/">Meta Council</a>, I compared three approaches across six domains and five models, with more than 450 benchmark runs. I tested choosing one answer, taking a majority vote and combining the agents&rsquo; reasoning while preserving dissent.
     </div>
     <div class="key-result">
-      <strong>Key Results:</strong> Synthesis outperforms single-best by 29&ndash;58% (p&lt;0.0001) &middot; 80% categorical accuracy vs 50% for single-best &middot; Synthesis amplification: 2.99x for mid-tier models &middot; Domain-dependent: synthesis wins in business (100%), single-best wins in legal (75%)
+      On three free-text benchmarks, weighted synthesis scored <strong>29&ndash;58% higher on composite semantic similarity</strong> than selecting a single answer. On mixed-domain multiple-choice questions, majority vote reached 80% accuracy, weighted synthesis 75% and single-answer selection 50%.
     </div>
     <div class="pub-tags">
       <span class="pub-tag">Multi-Agent Systems</span>
@@ -284,7 +284,7 @@
     </div>
     <div class="pub-links">
       <a href="research/meta-council-paper.pdf" class="btn-pdf">PDF</a>
-      <a href="https://meta-council.com" class="btn-demo" target="_blank">Live Demo</a>
+      <a href="https://meta-council.com" class="btn-demo" target="_blank" rel="noopener">Explore Meta Council</a>
     </div>
   </div>
 

@@ -4,9 +4,9 @@
   <title>Portfolio — Dave Liu</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Dave Liu's portfolio - ML research engineer and senior data scientist. Production ML systems at Shipt, Freenome, and Change Healthcare, plus independent AI research: multi-agent evaluation, LLM-grounded extraction, and values measurement.">
+  <meta name="description" content="Dave Liu built Meta Council, an AI-centric product management platform that helps teams decide what to build and keep the reasoning on the ticket.">
   <meta property="og:title" content="Portfolio — Dave Liu">
-  <meta property="og:description" content="ML research engineer and senior data scientist — production ML systems plus independent research on multi-agent evaluation, LLM-grounded extraction, and values measurement.">
+  <meta property="og:description" content="Dave Liu built Meta Council, an AI-centric product management platform that helps teams decide what to build and keep the reasoning on the ticket.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://daliu.github.io/images/og-card.png">
   <meta property="og:url" content="https://daliu.github.io/portfolio.html">
@@ -356,6 +356,10 @@
     margin-top: 10px;
     transition: background 0.3s;
   }
+  @media (max-width: 480px) {
+    .featured-project { padding: 20px 16px; }
+    .featured-project .btn-view { margin-left: 0 !important; max-width: 100%; white-space: normal; }
+  }
   .featured-project .btn-view:hover {
     background: #1abc9c;
     color: #fff;
@@ -445,7 +449,8 @@
 <div class="jumbotron text-center">
   <h1 class="sr-only">Dave Liu — Portfolio</h1>
   <img src="images/biz_pic.jpg" class="img-responsive img-circle margin slide" style="display:inline" alt="Dave Liu" height="400" width="400">
-  <p>ML Research Engineer &middot; Senior Data Scientist &middot; Systems Builder</p>
+  <p>Lead AI Engineer &middot; Senior Data Scientist</p>
+  <p>I built <a href="#projects" style="color:#fff; text-decoration:underline;">Meta Council</a> so teams can switch AI agents without losing the reasoning behind product decisions.</p>
   <div style="margin-top: 25px;">
     <a href="resume/resume.pdf" download class="btn btn-lg" style="background:#1abc9c; color:#fff; font-family:Montserrat,sans-serif; font-weight:600; padding: 12px 35px; border-radius: 4px; margin: 0 6px 10px;">Resume (PDF)</a>
     <a href="resume/" class="btn btn-lg" style="border: 2px solid #1abc9c; color:#1abc9c; font-family:Montserrat,sans-serif; font-weight:600; padding: 12px 35px; border-radius: 4px; margin: 0 6px 10px;">View Resume</a>
@@ -465,12 +470,12 @@
           <a class="outline-card" href="#about">
             <span class="outline-num">01</span>
             <span class="outline-title">About</span>
-            <span class="outline-desc">Why data, what ties the work together</span>
+            <span class="outline-desc">Why I built Meta Council and how I work with data</span>
           </a>
           <a class="outline-card" href="#experience">
             <span class="outline-num">02</span>
             <span class="outline-title">Experience</span>
-            <span class="outline-desc">Shipt, Freenome, Change Healthcare, Riviera, Berkeley research</span>
+            <span class="outline-desc">Behavioral health, Shipt, Freenome, Change Healthcare, Riviera, Berkeley research</span>
           </a>
           <a class="outline-card" href="#skills">
             <span class="outline-num">03</span>
@@ -487,7 +492,7 @@
           <a class="outline-card" href="#projects">
             <span class="outline-num">05</span>
             <span class="outline-title">Featured Projects</span>
-            <span class="outline-desc">Adaptive Domain Intelligence · Meta Council · AutoTrader · Patterns of Choice</span>
+            <span class="outline-desc">Meta Council · Adaptive Domain Intelligence · AutoTrader · Patterns of Choice</span>
           </a>
           <a class="outline-card" href="#other-projects">
             <span class="outline-num">06</span>
@@ -523,11 +528,13 @@
     <div class="col-sm-12">
       <h2>About Me</h2>
       <div class="section-divider"></div>
+      <p>I built <a href="#projects" style="color:#1abc9c;">Meta Council</a>, an AI-centric product management platform, because I kept running into the same problem. I could hand a new AI agent a ticket that said what to build and still have to explain why we chose it and how we&rsquo;d know it worked. I wanted the ticket to carry that part of the conversation too.</p>
+      <br>
       <p>I knew I wanted to work in data before I knew what a data scientist was. At ten years old I noticed a pattern: civilizations chased gold and spices, then oil, and now&mdash;in the information age&mdash;data. It struck me that data is the modern gold, and that understanding the world at any real depth requires massive amounts of it. That idea has guided every career decision I've made since.</p>
       <br>
       <p>I believe the world is far more complex and nuanced than most people think&mdash;or care to see. Beneath every decision, every behavior, every interaction lies a web of signals that, if you look closely enough, tells a richer story than the surface ever could. To me, understanding those nuances isn't just intellectually satisfying; it's how we build a world that works better for everyone. Predicting the future starts with genuinely understanding the past and present, and I think the best version of our future begins by understanding people.</p>
       <br>
-      <p>That philosophy has taken me across biotech, e-commerce, healthcare, recruiting, and fintech over the past decade. At <a href="https://www.shipt.com/" style="color:#1abc9c;">Shipt</a> I lead personalization for millions of grocery shoppers, and alongside that I am the lead AI engineer at a healthcare stealth startup, where I architected the clinical-scoring AI framework end to end, from document intake to clinician review. Before that I built the training and serving platform behind a <a href="https://freenome.com/" style="color:#1abc9c;">cancer detection model</a> at Freenome, designed a task-matching system that saved <a href="https://changehealthcare.com/" style="color:#1abc9c;">Change Healthcare</a> $7M a year, and built talent-ranking models at <a href="https://rivierapartners.com/" style="color:#1abc9c;">Riviera Partners</a>. On nights and weekends I run <a href="autotrader.html" style="color:#1abc9c;">AutoTrader</a>, a fully autonomous stock prediction system I built from scratch.</p>
+      <p>That philosophy has taken me across biotech, e-commerce, healthcare, recruiting, and fintech over the past decade. At <a href="https://www.shipt.com/" style="color:#1abc9c;">Shipt</a> I lead personalization for millions of grocery shoppers, and alongside that I work as the lead AI engineer at a behavioral health startup, where I built a system that helps clinicians review charts for quality audits. Before that I built the training and serving platform behind a <a href="https://freenome.com/" style="color:#1abc9c;">cancer detection model</a> at Freenome, designed a task-matching system that saved <a href="https://changehealthcare.com/" style="color:#1abc9c;">Change Healthcare</a> $7M a year, and built talent-ranking models at <a href="https://rivierapartners.com/" style="color:#1abc9c;">Riviera Partners</a>. On nights and weekends I run <a href="autotrader.html" style="color:#1abc9c;">AutoTrader</a>, a fully autonomous stock prediction system I built from scratch.</p>
       <br>
       <p>What ties all of that together is a belief that the hardest part of data science is rarely the model&mdash;it's getting the right data, defining the right metric, and making sure the thing actually ships. I spend as much time asking &ldquo;should we be measuring this at all?&rdquo; as I do writing training loops. It's an approach that's led to production systems at every company I've been part of, and one I don't plan on changing. In 2026 it became an independent research program&mdash;three self-published papers on multi-agent synthesis, model selection under distribution shift, and LLM-grounded feature extraction&mdash;all built on the same rule I use in production: the system that produces a number is never the one that grades it.</p>
     </div>
@@ -541,12 +548,23 @@
       <h2>Experience</h2>
       <div class="section-divider"></div>
 
+      <!-- Behavioral health -->
+      <div class="exp-block">
+        <span class="exp-date">March 2026 &ndash; Present</span><br>
+        <span class="exp-role">Lead AI Engineer &mdash; Series A behavioral health startup ($20M+ in total funding)</span>
+        <ul class="exp-list">
+          <li>Deployed a large language model to production to automate chart review for behavioral health quality audits. The model checks each criterion and cites supporting passages from the chart. Clinicians make the final call.</li>
+          <li>Evaluated changes against clinician-reviewed cases before release.</li>
+        </ul>
+      </div>
+
       <!-- Shipt -->
       <div class="exp-block">
         <span class="exp-date">September 2024 &ndash; Present</span><br>
         <span class="exp-role">Senior Data Scientist &mdash; <span class="exp-company"><a href="https://www.shipt.com/">Shipt</a></span> (Personalization Team)</span>
-        <p class="exp-context">Lead data scientist on Shipt's Personalization team, architecting recommender and eligibility systems behind personalized shelves for millions of grocery shoppers. Mentored 4 data scientists, including 2 direct reports.</p>
+        <p class="exp-context">Lead data scientist on Shipt's Personalization team, architecting recommender and eligibility systems behind personalized shelves for millions of grocery shoppers. Mentored 8+ data scientists, including two direct reports.</p>
         <ul class="exp-list">
+          <li>Led the redesign of <strong>Trending Items (Seasonality)</strong>. Replacing a shared list of locally popular items with seasonal recommendations tailored to each shopper increased <span class="metric-highlight">add-to-cart activity and shelf engagement</span>. Product novelty also improved.</li>
           <li>Built and launched Deals For You V2, replacing matrix factorization with two-tower retrieval and precision reranking. A CUPED-corrected A/B test drove <span class="metric-highlight">+91% shelf engagement</span>, <span class="metric-highlight">+1.76% order incidence</span>, and <span class="metric-highlight">+1.41% orders per user</span>.</li>
           <li>Audited pre-treatment imbalance and a variant activation gap before SVP planning, correcting the annualized estimate from +83K to <span class="metric-highlight">~50K incremental orders (95% CI: 20K&ndash;80K)</span> and <span class="metric-highlight">~$3.7M directional GMV</span>. The analysis preserved a real win while retiring an inflated topline.</li>
           <li>The validated result prompted leadership to re-plan H2 around Deals as a potential <span class="metric-highlight">~$6M contributor to Shipt's $20M incremental-GMV target</span>, prioritizing scale-up, holdback measurement, and reuse of the eligibility platform.</li>
@@ -731,6 +749,21 @@
 
   <h2>Featured Projects</h2>
   <div class="section-divider" style="margin: 0 auto 30px auto;"></div>
+  <!-- Featured Project: Meta Council -->
+  <div class="row">
+    <div class="col-sm-10 col-sm-offset-1">
+      <div class="featured-project text-left">
+        <h4 style="font-weight: 600; color: #303030; margin-bottom: 5px;">Meta Council &mdash; AI-centric product management platform</h4>
+        <span style="color: #1abc9c; font-size: 13px; font-family: Montserrat, sans-serif; letter-spacing: 1px;">2025 &ndash; PRESENT &middot; RESEARCH &amp; PRODUCT</span>
+        <p style="margin-top: 15px;">A feature request often leaves out the hardest part of a product decision. What did we rule out, and why? In Meta Council, the team records that reasoning alongside the work and the tests it needs to pass.</p>
+        <p>Suppose you&rsquo;ve spent two weeks building a feature with one AI agent and want a second opinion. The next agent can read the same ticket. If it suggests a familiar fix, you can ask, &ldquo;Why did we rule out the fix you just suggested?&rdquo;</p>
+        <p>In my research paper, I tested five models across six domains. On three free-text benchmarks, combining answers yielded <span class="metric-highlight">29&ndash;58% higher composite semantic similarity scores</span> than selecting the single best answer.</p>
+        <a href="https://meta-council.com" class="btn-view">TRY META COUNCIL &rarr;</a>
+        <a href="research/meta-council-paper.pdf" class="btn-view" style="margin-left: 10px; background: #474e5d;">READ THE PAPER &rarr;</a>
+      </div>
+    </div>
+  </div>
+
   <!-- Featured Project: Adaptive Domain Intelligence (Metis) -->
   <div class="row">
     <div class="col-sm-10 col-sm-offset-1">
@@ -742,20 +775,6 @@
         <a href="research/adaptive-domain-intelligence/" class="btn-view">READ THE WRITE-UP &rarr;</a>
         <a href="research/adaptive-domain-intelligence.pdf" class="btn-view" style="margin-left: 10px; background: #474e5d;">READ THE PAPER &rarr;</a>
         <a href="research/adaptive-domain-intelligence/audit/" class="btn-view" style="margin-left: 10px; background: #474e5d;">EXTRACTION-AUDIT TOOL &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Featured Project: Meta Council -->
-  <div class="row">
-    <div class="col-sm-10 col-sm-offset-1">
-      <div class="featured-project text-left" style="margin-bottom: 40px;">
-        <h4 style="font-weight: 600; color: #303030; margin-bottom: 5px;">Meta Council &mdash; Multi-Expert AI Decision Support Platform</h4>
-        <span style="color: #1abc9c; font-size: 13px; font-family: Montserrat, sans-serif; letter-spacing: 1px;">2025 &ndash; PRESENT &middot; RESEARCH &amp; PRODUCT</span>
-        <p style="margin-top: 15px;">A multi-agent LLM framework where N expert agents&mdash;each with a unique professional persona, analytical framework, and domain-specific decision criteria&mdash;analyze queries in parallel, then a weighted synthesis step produces structured decision documents with confidence scores, dissent preservation, and risk matrices. Designed for high-stakes domains where single-model outputs are too overconfident and opaque.</p>
-        <p>Empirically evaluated across <span class="metric-highlight">750+ benchmark runs</span>, 6 domains (medical, legal, business, policy, software engineering, general knowledge), and 5 models spanning 3B to frontier-class. Key findings: weighted synthesis outperforms single-best by 29&ndash;58% (p&lt;0.0001, d=2.16), the optimal aggregation method is domain-dependent (synthesis excels in business at 100% accuracy, but single-best leads in legal at 75%), and synthesis amplifies model quality non-linearly with mid-tier models benefiting most (2.5&ndash;3x amplification). Published as an independent research paper with 47 citations across 13 related work categories.</p>
-        <a href="https://meta-council.com" class="btn-view">TRY META COUNCIL &rarr;</a>
-        <a href="research/meta-council-paper.pdf" class="btn-view" style="margin-left: 10px; background: #474e5d;">READ THE PAPER &rarr;</a>
       </div>
     </div>
   </div>

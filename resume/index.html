@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Resume — Dave Liu</title>
-<meta name="description" content="Resume of David Liu — ML research engineer and senior data scientist. Production ML systems across biotech, e-commerce, healthcare, recruiting, and fintech, plus independent AI research on multi-agent synthesis and LLM-grounded extraction.">
+<meta name="description" content="David Liu, ML research engineer and senior data scientist. I built Meta Council for product teams, deployed an LLM for behavioral health audits and lead personalization at Shipt.">
 <meta property="og:title" content="Resume — Dave Liu">
-<meta property="og:description" content="Resume of David Liu — ML research engineer and senior data scientist building production ML systems and independent AI research.">
+<meta property="og:description" content="David Liu, ML research engineer and senior data scientist. I built Meta Council for product teams, deployed an LLM for behavioral health audits and lead personalization at Shipt.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://daliu.github.io/resume/">
 <meta property="og:image" content="https://daliu.github.io/images/og-card.png">
@@ -136,6 +136,7 @@
     color: var(--ink);
   }
   .role-company { color: var(--accent-dark); }
+  #meta-council { scroll-margin-top: 70px; }
   .role-dates {
     font-size: 12px;
     font-family: Montserrat, sans-serif;
@@ -205,7 +206,7 @@
   @media print {
     @page { size: letter; margin: 0.35in 0.5in; }
     body, html { background: #fff !important; color: var(--ink); }
-    nav, .toolbar, footer, .navbar, .navbar-fixed-top { display: none !important; }
+    .navbar-spacer, nav, .toolbar, footer, .navbar, .navbar-fixed-top { display: none !important; }
     .page {
       max-width: 100%;
       margin: 0;
@@ -215,20 +216,22 @@
     }
     a { color: var(--ink) !important; text-decoration: none !important; }
     .page a[href]:after { content: "" !important; } /* Bootstrap print styles append the raw URL */
-    section { margin: 6px 0 0; }
+    section { margin: 8px 0 0; }
+    section h2, .role-head { break-after: avoid; }
+    .skill-row { break-inside: avoid; }
     section h2 { font-size: 12px; margin-bottom: 3px; padding-bottom: 2px; }
     .resume-header h1 { font-size: 28px; }
     .resume-header { margin-bottom: 10px; padding-bottom: 6px; }
-    .role { margin-bottom: 5px; }
+    .role { margin-bottom: 10px; }
     .project { margin-bottom: 5px; }
     .pub { margin-bottom: 4px; }
     .role li, .compact-list li, .project p, .pub-title, .skill-row, .edu-row {
-      font-size: 11px;
-      margin-bottom: 1px;
-      line-height: 1.25;
+      font-size: 12px;
+      margin-bottom: 2px;
+      line-height: 1.34;
     }
-    .role-title, .project-title { font-size: 12.5px; }
-    .role-context { font-size: 11px; }
+    .role-title, .project-title { font-size: 14px; }
+    .role-context { font-size: 12px; }
     .role-dates, .project-tag { font-size: 10px; }
   }
 
@@ -272,7 +275,7 @@
   </div>
 </nav>
 
-<div style="height: 64px;"></div>
+<div class="navbar-spacer" aria-hidden="true" style="height: 64px;"></div>
 
 <div class="toolbar">
   <a href="resume.pdf" download>Download PDF</a>
@@ -283,13 +286,24 @@
 
   <header class="resume-header">
     <h1>David Liu</h1>
-    <p class="tagline">ML Research Engineer &amp; Senior Data Scientist · 14 years writing code, a decade of production ML across biotech, e-commerce, healthcare, recruiting, and fintech.</p>
+    <p class="tagline">ML Research Engineer &amp; Senior Data Scientist</p>
     <p class="tagline" style="font-style: normal; margin-top: 4px; font-size: 13px;"><a href="https://daliu.github.io/">daliu.github.io</a> · <a href="https://github.com/daliu">github.com/daliu</a> · <a href="https://www.linkedin.com/in/dave-l-a3139775/">linkedin.com/in/dave-l-a3139775</a></p>
   </header>
 
   <section>
-    <h2>Summary</h2>
-    <p>At every company I've worked for, I have built production machine learning systems end-to-end — data ingestion, feature engineering, training, serving, and measurement — and I instrument them to verify their own claims. My work has a consistent pattern: question the accepted metric, find the architectural gap, build the system others extend into production. Currently leading personalization at Shipt for millions of grocery shoppers, and concurrently the lead AI engineer at a healthcare stealth startup, where I architected the clinical-scoring AI framework end to end, from document intake and scoring to clinician review and evaluation. Previously a Machine Learning Research Engineer at Freenome (multiomics cancer detection) and a Sr. ML Engineer at Change Healthcare. I also run an independent AI research program — three papers spanning multi-agent synthesis, model selection under distribution shift, and LLM-grounded feature extraction — with evaluation designed so the system that produces a number is never the one that grades it.</p>
+    <h2>What I build</h2>
+    <p>I've spent a decade taking machine learning systems from raw data to production and measuring how well they work. I lead personalization at Shipt and deployed an LLM that helps clinicians review charts for behavioral health quality audits.</p>
+    <div class="role" id="meta-council">
+      <div class="role-head">
+        <span class="role-title"><a href="https://meta-council.com/">Meta Council</a> — AI-centric product management platform</span>
+        <span class="role-dates">2025 — Present</span>
+      </div>
+      <ul>
+        <li>Built <a href="https://meta-council.com/">meta-council.com</a> so product teams can decide what to ship, assign work to AI agents and ask a second model for a review without explaining the project all over again.</li>
+        <li>Connected agents to shared tickets through the Model Context Protocol (MCP). A reviewer can see why the team ruled out an approach and test the result against the original acceptance criteria.</li>
+        <li>Compared ways to combine model answers across six domains. On three free-text benchmarks, weighted synthesis scored <strong>29–58% higher on semantic similarity</strong> than choosing a single answer. <a href="https://daliu.github.io/research/meta-council-paper.pdf">Read the study</a>.</li>
+      </ul>
+    </div>
   </section>
 
   <section>
@@ -297,16 +311,14 @@
 
     <div class="role">
       <div class="role-head">
-        <span class="role-title">Lead AI Engineer <span class="role-company">— Stealth Startup</span> (Behavioral Health AI)</span>
+        <span class="role-title">Lead AI Engineer <span class="role-company">— Behavioral Health Startup</span></span>
         <span class="role-dates">Mar 2026 — Present</span>
       </div>
-      <p class="role-context">Lead AI engineer (concurrent with Shipt) at a healthcare startup building behavioral-health solutions with LLMs. I architected its clinical-scoring AI framework end to end, from document intake to clinician review.</p>
+      <p class="role-context">Series A startup with $20M+ in total funding. Concurrent with Shipt.</p>
       <ul>
-        <li>Architected the production scoring pipeline: OCR on case documents, an LLM on <strong>AWS Bedrock</strong> (zero-retention) scoring each clinical criterion, and a rule-based tree that rolls criteria up to the final score. Quoted evidence is checked against the source text, so every score traces back to the chart.</li>
-        <li>Designed the trust layer: recommendation lanes (auto-release, suggest, review-required, suppress), fixed safety gates for high-risk findings, and reviewer-reliability weighting. Output is advisory; the <strong>clinician always has the final say</strong>.</li>
-        <li>Built the evaluation loop: a run ledger, A/B arms with significance tests, and scorecards against clinician-reviewed cases. A change ships only if it passes a no-net-regression gate; most prompt changes I tested were rejected on that evidence. Same expert-gated pattern as my <strong>Adaptive Domain Intelligence</strong> research.</li>
-        <li>Designed a model adapter and response cache for like-for-like model comparison; outputs are validated in a <strong>PHI-compliant AI Sandbox</strong>.</li>
-        <li>Built an <strong>LLM-as-judge</strong> pipeline for visual elements in clinical documents, and SMOTE-inspired synthetic test cases (controlled perturbations of real examples) to widen regression coverage.</li>
+        <li>Deployed a <strong>large language model (LLM) to production</strong> to automate chart review for behavioral health quality audits. Clinicians can check the evidence for each finding and make the final decision.</li>
+        <li>Designed the full audit workflow. It extracts text from scanned charts, scores each criterion with an LLM on AWS Bedrock and checks quoted evidence against the source document.</li>
+        <li>Tested model and prompt changes against clinician-reviewed cases before release. Rejected changes that degraded performance and designed separate review rules for high-risk findings.</li>
       </ul>
     </div>
 
@@ -315,11 +327,11 @@
         <span class="role-title">Senior Data Scientist <span class="role-company">— Shipt</span> (Personalization Team)</span>
         <span class="role-dates">Sep 2024 — Present</span>
       </div>
-      <p class="role-context">Lead data scientist on Shipt's Personalization team; designed and built the recommendation platform behind personalized shelves for millions of shoppers, from model to measurement, with Engineering on serving. Mentored 4 data scientists, including 2 direct reports.</p>
+      <p class="role-context">Lead personalization for millions of grocery shoppers. Mentored 8+ data scientists, including two direct reports.</p>
       <ul>
-        <li>Built and launched Deals For You V2, replacing matrix factorization with two-tower retrieval and precision reranking; a CUPED-corrected A/B test drove <strong>+91% shelf engagement</strong>, <strong>+1.76% order incidence</strong>, and <strong>+1.41% orders per user</strong>.</li>
-        <li>Audited pre-treatment imbalance and a variant activation gap before SVP planning, correcting the annualized estimate from +83K to <strong>~50K incremental orders (95% CI: 20K–80K)</strong> and <strong>~$3.7M directional GMV</strong>; preserved a real win while retiring an inflated topline.</li>
-        <li>The validated result prompted leadership to re-plan H2 around Deals as a potential <strong>~$6M contributor to Shipt's $20M incremental-GMV target</strong>, prioritizing scale-up, holdback measurement, and reuse of the eligibility platform.</li>
+        <li>Led the redesign of <strong>Trending Items (Seasonality)</strong>. Replaced a shared list of locally popular items with seasonal picks tailored to each shopper. The new shelf increased <strong>add-to-cart activity and engagement</strong> and improved product novelty.</li>
+        <li>Built and launched <strong>Deals For You V2</strong> with two-tower retrieval and reranking. A CUPED-adjusted A/B test measured <strong>91% higher shelf engagement</strong>, a <strong>1.76% increase in order incidence</strong> and <strong>1.41% more orders per user</strong>.</li>
+        <li>Found an imbalance between test groups and a gap in who received the new experience. Corrected the annual estimate from 83,000 to <strong>50,000 incremental orders</strong> (95% CI of 20,000–80,000), worth roughly $3.7M in projected gross merchandise value.</li>
         <li>Architected a reusable real-time Eligibility platform: a store-scoped hard pre-filter before ANN with swappable content tables; reduced an initial <strong>448M-row design by ~95%</strong> to ~20M store-specific rows plus a compact global set, zero-downtime refreshes, and a p99 &lt;750 ms serving target.</li>
         <li>Across the broader personalization portfolio, delivered up to <strong>23% Personalized GMV lift</strong> across A/B-tested shelves and a cold-start strategy with <strong>+47% engagement</strong> and <strong>+8% first-time orders</strong>.</li>
         <li>Created the Personalization Interaction Score (views → clicks → ATC → purchases) and an automated Shelf Attribution pipeline; challenged an irreproducible 5% attribution claim, established the defensible 1–4% range, and raised the organization's measurement standard.</li>
@@ -404,12 +416,6 @@
       <span class="project-title">Adaptive Domain Intelligence — LLM-as-Feature-Engineer Architecture</span>
       <span class="project-tag">2026 · Research · Working Paper</span>
       <p>Research architecture for compressing qualitative records (court opinions, clinical notes) into calibrated predictions without trusting the LLM: the model only proposes feature schemas and performs verbatim-quote-grounded extraction — unsupported values are dropped and counted toward a measured hallucination rate — while a small calibrated classical model makes the prediction; self-improvement is gated by a domain expert and a frozen gold set (permutation test + subgroup-fairness veto). Validated as a known-answer test on four real legal corpora: re-derives six decades of established judicial-politics signals and nulls, and correctly lands at chance on an ECtHR leakage trap where prior text-only work reported ~79%. An automated verifier re-derives every headline number (8/8, zero drift).</p>
-    </div>
-
-    <div class="project">
-      <span class="project-title">Meta Council — Multi-Expert AI Decision Support Platform</span>
-      <span class="project-tag">2025 — Present · Research &amp; Product</span>
-      <p>Multi-agent LLM framework where N expert agents (each with a unique persona and analytical framework) analyze queries in parallel, then a weighted synthesis step produces structured decision documents with confidence scores, dissent preservation, and risk matrices. Evaluated across 750+ benchmark runs spanning 6 domains and 5 models (3B to frontier-class): synthesis outperforms single-best by 29–58% (p&lt;0.0001, d=2.16); the optimal aggregation method is domain-dependent; synthesis amplifies model quality non-linearly. Published as an independent research paper.</p>
     </div>
 
     <div class="project">
