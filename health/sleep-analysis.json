@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-30T08:00:36.712270",
+  "updated": "2026-12-30T14:00:11.706978",
   "date_range": {
     "start": "2026-01-12",
-    "end": "2026-12-29",
-    "nights": 239,
-    "consecutive_pairs": 196
+    "end": "2026-12-30",
+    "nights": 240,
+    "consecutive_pairs": 197
   },
   "variables": [
     {
@@ -53,38 +53,38 @@
   "autocorr": {
     "sleep_score": {
       "rho": -0.154,
-      "p": 0.0315,
-      "n": 196
+      "p": 0.031,
+      "n": 197
     },
     "sleep_hours": {
-      "rho": -0.283,
+      "rho": -0.281,
       "p": 0.0001,
-      "n": 196
+      "n": 197
     },
     "deep_mins": {
-      "rho": 0.049,
-      "p": 0.4921,
-      "n": 196
+      "rho": 0.057,
+      "p": 0.4257,
+      "n": 197
     },
     "rem_mins": {
       "rho": -0.193,
-      "p": 0.0068,
-      "n": 196
+      "p": 0.0065,
+      "n": 197
     },
     "light_mins": {
-      "rho": -0.16,
-      "p": 0.0252,
-      "n": 196
+      "rho": -0.157,
+      "p": 0.028,
+      "n": 197
     },
     "awake_count": {
-      "rho": -0.158,
-      "p": 0.0274,
-      "n": 196
+      "rho": -0.153,
+      "p": 0.0313,
+      "n": 197
     },
     "bedtime": {
-      "rho": 0.086,
-      "p": 0.2298,
-      "n": 196
+      "rho": 0.093,
+      "p": 0.1954,
+      "n": 197
     }
   },
   "cross_lag": [
@@ -92,176 +92,176 @@
       "from": "sleep_score",
       "to": "sleep_score",
       "rho": -0.154,
-      "p": 0.0315,
-      "n": 196,
+      "p": 0.031,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "sleep_score",
       "to": "sleep_hours",
-      "rho": -0.235,
-      "p": 0.0009,
-      "n": 196,
+      "rho": -0.233,
+      "p": 0.001,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "sleep_score",
       "to": "deep_mins",
-      "rho": 0.037,
-      "p": 0.61,
-      "n": 196,
+      "rho": 0.033,
+      "p": 0.6447,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "sleep_score",
       "to": "rem_mins",
-      "rho": -0.197,
-      "p": 0.0057,
-      "n": 196,
+      "rho": -0.195,
+      "p": 0.0061,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "sleep_score",
       "to": "light_mins",
-      "rho": -0.224,
-      "p": 0.0016,
-      "n": 196,
+      "rho": -0.222,
+      "p": 0.0017,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "sleep_score",
       "to": "awake_count",
-      "rho": -0.057,
-      "p": 0.4286,
-      "n": 196,
+      "rho": -0.055,
+      "p": 0.439,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "sleep_score",
       "to": "bedtime",
-      "rho": 0.218,
-      "p": 0.0022,
-      "n": 196,
+      "rho": 0.214,
+      "p": 0.0025,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "sleep_hours",
       "to": "sleep_score",
       "rho": -0.193,
-      "p": 0.0067,
-      "n": 196,
+      "p": 0.0065,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "sleep_hours",
       "to": "sleep_hours",
-      "rho": -0.283,
+      "rho": -0.281,
       "p": 0.0001,
-      "n": 196,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "sleep_hours",
       "to": "deep_mins",
-      "rho": 0.005,
-      "p": 0.9412,
-      "n": 196,
+      "rho": -0.0,
+      "p": 0.9995,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "sleep_hours",
       "to": "rem_mins",
-      "rho": -0.208,
-      "p": 0.0034,
-      "n": 196,
+      "rho": -0.206,
+      "p": 0.0037,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "sleep_hours",
       "to": "light_mins",
-      "rho": -0.253,
+      "rho": -0.251,
       "p": 0.0004,
-      "n": 196,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "sleep_hours",
       "to": "awake_count",
-      "rho": -0.102,
-      "p": 0.1565,
-      "n": 196,
+      "rho": -0.098,
+      "p": 0.1686,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "sleep_hours",
       "to": "bedtime",
-      "rho": 0.24,
-      "p": 0.0007,
-      "n": 196,
+      "rho": 0.234,
+      "p": 0.0009,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "deep_mins",
       "to": "sleep_score",
-      "rho": -0.13,
-      "p": 0.0689,
-      "n": 196,
+      "rho": -0.128,
+      "p": 0.0721,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "deep_mins",
       "to": "sleep_hours",
-      "rho": -0.205,
-      "p": 0.0039,
-      "n": 196,
+      "rho": -0.206,
+      "p": 0.0036,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "deep_mins",
       "to": "deep_mins",
-      "rho": 0.049,
-      "p": 0.4921,
-      "n": 196,
+      "rho": 0.057,
+      "p": 0.4257,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "deep_mins",
       "to": "rem_mins",
-      "rho": -0.117,
-      "p": 0.1023,
-      "n": 196,
+      "rho": -0.121,
+      "p": 0.0914,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "deep_mins",
       "to": "light_mins",
-      "rho": -0.241,
-      "p": 0.0007,
-      "n": 196,
+      "rho": -0.242,
+      "p": 0.0006,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "deep_mins",
       "to": "awake_count",
-      "rho": -0.165,
-      "p": 0.0205,
-      "n": 196,
+      "rho": -0.17,
+      "p": 0.0171,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "deep_mins",
       "to": "bedtime",
-      "rho": 0.166,
-      "p": 0.0202,
-      "n": 196,
+      "rho": 0.174,
+      "p": 0.0146,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "rem_mins",
       "to": "sleep_score",
       "rho": -0.186,
-      "p": 0.009,
-      "n": 196,
+      "p": 0.0088,
+      "n": 197,
       "fdr_sig": true
     },
     {
@@ -269,215 +269,215 @@
       "to": "sleep_hours",
       "rho": -0.264,
       "p": 0.0002,
-      "n": 196,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "rem_mins",
       "to": "deep_mins",
-      "rho": 0.009,
-      "p": 0.8981,
-      "n": 196,
+      "rho": 0.01,
+      "p": 0.8928,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "rem_mins",
       "to": "rem_mins",
       "rho": -0.193,
-      "p": 0.0068,
-      "n": 196,
+      "p": 0.0065,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "rem_mins",
       "to": "light_mins",
       "rho": -0.252,
-      "p": 0.0004,
-      "n": 196,
+      "p": 0.0003,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "rem_mins",
       "to": "awake_count",
       "rho": -0.117,
-      "p": 0.1027,
-      "n": 196,
+      "p": 0.1003,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "rem_mins",
       "to": "bedtime",
       "rho": 0.216,
-      "p": 0.0024,
-      "n": 196,
+      "p": 0.0023,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "light_mins",
       "to": "sleep_score",
-      "rho": -0.092,
-      "p": 0.1982,
-      "n": 196,
+      "rho": -0.093,
+      "p": 0.1933,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "light_mins",
       "to": "sleep_hours",
-      "rho": -0.185,
-      "p": 0.0095,
-      "n": 196,
+      "rho": -0.181,
+      "p": 0.0107,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "light_mins",
       "to": "deep_mins",
-      "rho": 0.025,
-      "p": 0.7248,
-      "n": 196,
+      "rho": 0.017,
+      "p": 0.8129,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "light_mins",
       "to": "rem_mins",
-      "rho": -0.132,
-      "p": 0.0652,
-      "n": 196,
+      "rho": -0.128,
+      "p": 0.0739,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "light_mins",
       "to": "light_mins",
-      "rho": -0.16,
-      "p": 0.0252,
-      "n": 196,
+      "rho": -0.157,
+      "p": 0.028,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "light_mins",
       "to": "awake_count",
-      "rho": -0.08,
-      "p": 0.2632,
-      "n": 196,
+      "rho": -0.075,
+      "p": 0.2961,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "light_mins",
       "to": "bedtime",
-      "rho": 0.157,
-      "p": 0.0275,
-      "n": 196,
+      "rho": 0.148,
+      "p": 0.0383,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "awake_count",
       "to": "sleep_score",
-      "rho": 0.047,
-      "p": 0.5162,
-      "n": 196,
+      "rho": 0.046,
+      "p": 0.5233,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "awake_count",
       "to": "sleep_hours",
-      "rho": -0.045,
-      "p": 0.5297,
-      "n": 196,
+      "rho": -0.044,
+      "p": 0.5428,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "awake_count",
       "to": "deep_mins",
-      "rho": -0.008,
-      "p": 0.9163,
-      "n": 196,
+      "rho": -0.013,
+      "p": 0.8589,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "awake_count",
       "to": "rem_mins",
-      "rho": -0.045,
-      "p": 0.5347,
-      "n": 196,
+      "rho": -0.042,
+      "p": 0.5586,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "awake_count",
       "to": "light_mins",
-      "rho": -0.029,
-      "p": 0.6833,
-      "n": 196,
+      "rho": -0.028,
+      "p": 0.7005,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "awake_count",
       "to": "awake_count",
-      "rho": -0.158,
-      "p": 0.0274,
-      "n": 196,
+      "rho": -0.153,
+      "p": 0.0313,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "awake_count",
       "to": "bedtime",
-      "rho": 0.05,
-      "p": 0.4833,
-      "n": 196,
+      "rho": 0.045,
+      "p": 0.5333,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "bedtime",
       "to": "sleep_score",
       "rho": 0.146,
-      "p": 0.0411,
-      "n": 196,
+      "p": 0.0406,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "bedtime",
       "to": "sleep_hours",
-      "rho": 0.15,
-      "p": 0.0364,
-      "n": 196,
+      "rho": 0.147,
+      "p": 0.0392,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "bedtime",
       "to": "deep_mins",
-      "rho": 0.05,
-      "p": 0.4846,
-      "n": 196,
+      "rho": 0.057,
+      "p": 0.4239,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "bedtime",
       "to": "rem_mins",
-      "rho": 0.177,
-      "p": 0.0132,
-      "n": 196,
+      "rho": 0.172,
+      "p": 0.0154,
+      "n": 197,
       "fdr_sig": true
     },
     {
       "from": "bedtime",
       "to": "light_mins",
-      "rho": 0.095,
-      "p": 0.1837,
-      "n": 196,
+      "rho": 0.093,
+      "p": 0.1949,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "bedtime",
       "to": "awake_count",
-      "rho": 0.049,
-      "p": 0.4968,
-      "n": 196,
+      "rho": 0.044,
+      "p": 0.5374,
+      "n": 197,
       "fdr_sig": false
     },
     {
       "from": "bedtime",
       "to": "bedtime",
-      "rho": 0.086,
-      "p": 0.2298,
-      "n": 196,
+      "rho": 0.093,
+      "p": 0.1954,
+      "n": 197,
       "fdr_sig": false
     }
   ],
@@ -491,7 +491,7 @@
         "mean": 71.4,
         "n": 67
       },
-      "baseline": 69.6,
+      "baseline": 69.7,
       "delta": -4.8,
       "p": 0.0567,
       "direction": "rebound"
@@ -512,16 +512,16 @@
     },
     "deep_mins": {
       "after_high": {
-        "mean": 94.8,
-        "n": 66
+        "mean": 95.1,
+        "n": 67
       },
       "after_low": {
         "mean": 92.1,
         "n": 66
       },
-      "baseline": 93.6,
-      "delta": 2.7,
-      "p": 0.5724,
+      "baseline": 93.7,
+      "delta": 3.1,
+      "p": 0.5053,
       "direction": "persistence"
     },
     "rem_mins": {
@@ -533,7 +533,7 @@
         "mean": 84.3,
         "n": 66
       },
-      "baseline": 78.1,
+      "baseline": 78.0,
       "delta": -18.3,
       "p": 0.0118,
       "direction": "rebound"
@@ -544,12 +544,12 @@
         "n": 66
       },
       "after_low": {
-        "mean": 211.4,
+        "mean": 212.8,
         "n": 66
       },
-      "baseline": 193.5,
-      "delta": -30.7,
-      "p": 0.0614,
+      "baseline": 193.3,
+      "delta": -32.1,
+      "p": 0.0472,
       "direction": "rebound"
     },
     "awake_count": {
@@ -559,51 +559,51 @@
       },
       "after_low": {
         "mean": 1.0,
-        "n": 113
+        "n": 114
       },
       "baseline": 0.8,
       "delta": -0.4,
-      "p": 0.0432,
+      "p": 0.0491,
       "direction": "rebound"
     },
     "bedtime": {
       "after_high": {
-        "mean": 26.0,
-        "n": 67
+        "mean": 26.1,
+        "n": 66
       },
       "after_low": {
         "mean": 25.9,
         "n": 66
       },
       "baseline": 26.1,
-      "delta": 0.1,
-      "p": 0.1851,
+      "delta": 0.2,
+      "p": 0.1523,
       "direction": "persistence"
     }
   },
   "bedtime_effect": {
     "median_bedtime": 25.88,
-    "n_late": 97,
+    "n_late": 98,
     "n_early": 99,
     "sleep_score": {
-      "late_mean": 72.7,
+      "late_mean": 72.8,
       "early_mean": 66.6,
-      "p": 0.0025
+      "p": 0.0024
     },
     "sleep_hours": {
       "late_mean": 6.4,
       "early_mean": 5.8,
-      "p": 0.0205
+      "p": 0.022
     },
     "deep_mins": {
-      "late_mean": 95.3,
+      "late_mean": 95.5,
       "early_mean": 91.9,
-      "p": 0.1802
+      "p": 0.1531
     },
     "awake_count": {
       "late_mean": 0.8,
       "early_mean": 0.8,
-      "p": 0.7741
+      "p": 0.8187
     }
   },
   "series": [
@@ -3235,11 +3235,22 @@
       "awake_mins": 0,
       "awake_count": 0,
       "bedtime": 27.88
+    },
+    {
+      "date": "2026-12-30",
+      "sleep_score": 74,
+      "sleep_hours": 5.7,
+      "deep_mins": 120,
+      "light_mins": 166,
+      "rem_mins": 57,
+      "awake_mins": 6,
+      "awake_count": 0,
+      "bedtime": 28.77
     }
   ],
   "insights": [
     {
-      "text": "Total sleep rebounds night-to-night: a high night is usually followed by a lower one (rho=-0.28, p=0.000, n=196). After a top-third total sleep night it averages 5.6 vs 6.7 after a bottom-third night. Classic sleep homeostasis \u2014 your body corrects toward balance.",
+      "text": "Total sleep rebounds night-to-night: a high night is usually followed by a lower one (rho=-0.28, p=0.000, n=197). After a top-third total sleep night it averages 5.6 vs 6.7 after a bottom-third night. Classic sleep homeostasis \u2014 your body corrects toward balance.",
       "impact": "neutral"
     },
     {
@@ -3247,7 +3258,7 @@
       "impact": "neutral"
     },
     {
-      "text": "Interruptions shows a suggestive rebound: 0.6 after a high night vs 1.0 after a low one (p=0.043, n=83+113).",
+      "text": "Interruptions shows a suggestive rebound: 0.6 after a high night vs 1.0 after a low one (p=0.049, n=83+114).",
       "impact": "neutral"
     },
     {
@@ -3255,23 +3266,23 @@
       "impact": "neutral"
     },
     {
-      "text": "Deep sleep is the steady exception \u2014 it neither carries over nor rebounds (rho=+0.05, n.s.), holding roughly constant regardless of the night before. Your body defends it.",
+      "text": "Deep sleep is the steady exception \u2014 it neither carries over nor rebounds (rho=+0.06, n.s.), holding roughly constant regardless of the night before. Your body defends it.",
       "impact": "positive"
     },
     {
-      "text": "More rem sleep one night \u2192 less total sleep the next (rho=-0.26, p=0.000, n=196; survives multiple-comparison correction).",
+      "text": "More rem sleep one night \u2192 less total sleep the next (rho=-0.26, p=0.000, n=197; survives multiple-comparison correction).",
       "impact": "neutral"
     },
     {
-      "text": "More total sleep one night \u2192 less light sleep the next (rho=-0.25, p=0.000, n=196; survives multiple-comparison correction).",
+      "text": "More rem sleep one night \u2192 less light sleep the next (rho=-0.25, p=0.000, n=197; survives multiple-comparison correction).",
       "impact": "neutral"
     },
     {
-      "text": "More rem sleep one night \u2192 less light sleep the next (rho=-0.25, p=0.000, n=196; survives multiple-comparison correction).",
+      "text": "More total sleep one night \u2192 less light sleep the next (rho=-0.25, p=0.000, n=197; survives multiple-comparison correction).",
       "impact": "neutral"
     },
     {
-      "text": "A later-than-usual bedtime is followed by a next-night sleep score of 73 vs 67 after an earlier bedtime (p=0.003).",
+      "text": "A later-than-usual bedtime is followed by a next-night sleep score of 73 vs 67 after an earlier bedtime (p=0.002).",
       "impact": "positive"
     }
   ]
