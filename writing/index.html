@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Philosophy / Writing — Dave Liu</title>
+  <meta name="author" content="Dave Liu">
+  <meta name="description" content="Dave Liu on the people missing from the data, the week he joined a running club, and what happens when two people tell the same story.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Philosophy / Writing — Dave Liu">
+  <meta property="og:description" content="Short fiction and personal essays on how I make decisions, what I measure, and whose side of the story I’m missing.">
+  <meta property="og:url" content="https://daliu.github.io/writing/">
+  <meta property="og:image" content="https://daliu.github.io/images/og-card.png">
+  <link rel="canonical" href="https://daliu.github.io/writing/">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=GT-WK5N6S6F"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'GT-WK5N6S6F');
+  </script>
+  <style>
+    :root {
+      --ink: #2e3029;
+      --green: #214c3d;
+      --russet: #994829;
+      --rule: #d7cdb9;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0 auto;
+      padding: 0 clamp(1.25rem, 6vw, 5rem);
+      max-width: 76rem;
+      color: var(--ink);
+      background: #fbf8ef;
+      font: 1.175rem/1.65 Georgia, "Times New Roman", serif;
+    }
+    a { color: var(--green); text-underline-offset: .22em; }
+    a:hover, a:focus-visible { color: var(--russet); }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    .masthead, footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .75rem;
+      font: 500 .925rem/1.4 var(--sans);
+      padding-block: 1.35rem;
+    }
+    .masthead { border-bottom: 1px solid var(--rule); }
+    .masthead a, .contents a { text-decoration: none; }
+    .masthead a { padding-block: .4rem; }
+    .masthead nav { display: flex; gap: clamp(.9rem, 3vw, 2.2rem); }
+    .masthead a:hover, .masthead [aria-current] { text-decoration: underline; text-underline-offset: .45em; }
+    .masthead [aria-current] { text-decoration-color: var(--russet); text-decoration-thickness: 2px; }
+    .masthead .name { font: bold 1.5rem/1.2 Georgia, serif; letter-spacing: -.04em; }
+    .intro {
+      display: grid;
+      grid-template-columns: 1.85fr 1fr;
+      align-items: center;
+      gap: 1rem;
+      padding-block: clamp(2rem, 4vw, 3rem);
+      border-bottom: 1px solid var(--rule);
+    }
+    h1, h2 { font-weight: 400; color: var(--green); text-wrap: balance; }
+    h1 { margin: 0; font-size: clamp(2rem, 6.4vw, 4.95rem); letter-spacing: -.055em; line-height: 1.1; }
+    h1 span { color: var(--russet); font-weight: 400; }
+    .intro p {
+      max-width: 29em;
+      margin: 1.2rem 0 0;
+      font-size: clamp(1.18rem, 1.85vw, 1.42rem);
+      line-height: 1.48;
+      text-wrap: pretty;
+    }
+    .intro img { width: 100%; height: auto; }
+    .collection {
+      display: grid;
+      grid-template-columns: minmax(13rem, 1fr) minmax(0, 40rem);
+      gap: clamp(2rem, 6vw, 6rem);
+      padding-block: clamp(2.5rem, 5vw, 4.25rem);
+      padding-right: 4%;
+    }
+    .contents { position: sticky; top: 2.5rem; align-self: start; }
+    .label {
+      margin: 0 0 .8rem;
+      font: 650 .74rem/1.5 var(--sans);
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      color: var(--russet);
+    }
+    .contents ol { padding: 0; margin: 0; list-style: none; counter-reset: item; }
+    .contents li { counter-increment: item; border-bottom: 1px solid var(--rule); }
+    .contents a {
+      display: flex;
+      gap: .85rem;
+      align-items: baseline;
+      padding-block: .9rem;
+      font-size: 1.06rem;
+      line-height: 1.35;
+    }
+    .contents a::before {
+      content: counter(item, decimal-leading-zero);
+      color: var(--russet);
+      font: italic .92rem Georgia, serif;
+    }
+    .contents a:hover { text-decoration: underline; }
+    article { scroll-margin-top: 2rem; }
+    article + article {
+      margin-top: 3rem;
+      border-top: 1px solid var(--rule);
+      padding-top: 3rem;
+    }
+    h2 { margin: 0 0 1.25rem; font-size: clamp(2rem, 4vw, 2.8rem); letter-spacing: -.038em; line-height: 1.12; }
+    article p { margin: 0 0 1em; text-wrap: pretty; }
+    article p:last-child { margin: 0; }
+    blockquote { margin: 1.4rem 0; padding-left: 1.25rem; border-left: 2px solid #b9603c; font-size: 1.22em; line-height: 1.42; font-style: italic; }
+    .read { display: inline-block; padding-block: .25rem; font: 600 1rem/1.5 var(--sans); }
+    footer { border-top: 1px solid var(--rule); padding-block: 1.75rem; }
+    @media (max-width: 52rem) {
+      .collection { display: block; padding: 0 0 3.5rem; }
+      .contents { position: static; margin: 1.8rem 0 2.6rem; }
+      .contents ol { display: grid; grid-template-columns: repeat(2, 1fr); column-gap: 1.25rem; }
+    }
+    @media (max-width: 40rem) {
+      body { font-size: 1.1rem; }
+      .masthead { font-size: .83rem; padding-block: .85rem; flex-wrap: wrap; }
+      .masthead .name { font-size: 1.25rem; }
+      .intro { grid-template-columns: 1fr; gap: 1.25rem; padding-block: 2.25rem 1.4rem; }
+      .intro img { width: 62%; max-width: 15rem; justify-self: center; }
+      h1 { font-size: 9.65vw; }
+      .intro p { margin-top: .95rem; }
+      .contents ol { display: block; }
+      .contents a { padding-block: .72rem; }
+      article + article { margin-top: 2rem; padding-top: 2rem; }
+    }
+    @media (max-width: 22rem) {
+      .masthead { gap: .4rem; font-size: .78rem; }
+      .masthead nav { gap: .65rem; }
+      .masthead .name { font-size: 1.1rem; }
+    }
+    @media print {
+      .masthead nav, .intro img, .contents, footer { display: none; }
+      body { background: white; font-size: 11pt; }
+      .collection, .intro { display: block; padding: 1rem 0; }
+      h2, .label { break-after: avoid; }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="masthead">
+    <a class="name" href="../">Dave Liu</a>
+    <nav aria-label="Site">
+      <a href="../portfolio.html">Portfolio</a>
+      <a href="./" aria-current="page">Writing</a>
+      <a href="../publications.html">Publications</a>
+    </nav>
+  </header>
+  <main>
+    <header class="intro">
+      <div>
+        <h1>Philosophy <span>/</span> <em>Writing</em></h1>
+        <p>As a data scientist, I spend a lot of time wondering whose experience I’m missing. When I write fiction, I get to hand that person the pen.</p>
+      </div>
+      <img src="notebook.svg" alt="" width="440" height="290">
+    </header>
+
+    <div class="collection">
+      <nav class="contents" aria-label="On this page">
+        <p class="label">Contents</p>
+        <ol>
+          <li><a href="#fourteen">I’m not the bad guy.</a></li>
+          <li><a href="#groceries">Two dollars off coffee</a></li>
+          <li><a href="#running">Joining a running club</a></li>
+          <li><a href="#names">The other five dogs</a></li>
+        </ol>
+      </nav>
+
+      <div>
+        <article id="fourteen" aria-labelledby="fiction-title">
+          <p class="label">Short fiction</p>
+          <h2 id="fiction-title">I’m not the bad guy.</h2>
+          <blockquote cite="../stories/im-not-the-bad-guy/">
+            “The first time Ruth walked to the kitchen after the stroke, it was to tell me I was cutting an onion wrong.”
+          </blockquote>
+          <p>It takes Ruth fourteen steps to get from her chair to the kitchen. Her husband keeps track in a little book on top of the icebox. One morning they get to laughing so hard after eleven steps that he has to get her a chair. He writes down fourteen.</p>
+          <p>Give me just the notebook and I could make you a pretty convincing chart of how well Ruth is doing.</p>
+          <p>I wrote two stories about this family. Her husband tells the first one. Their daughter, Annie, tells the second. I’m curious how far you get into each before you make up your mind about the person telling it.</p>
+          <a class="read" href="../stories/im-not-the-bad-guy/">Read both stories and the afterword <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article id="groceries" aria-labelledby="groceries-title">
+          <p class="label">Working at Shipt</p>
+          <h2 id="groceries-title">Two dollars off coffee</h2>
+          <p>If I save you two dollars on the coffee you buy every week, I’ve saved you two dollars. If I save you ten dollars on a coffee maker you had no intention of buying, how much have I saved you?</p>
+          <p>My first year at Shipt, I spent weeks trying to understand who our customers were. I’d order groceries and talk to the Shoppers who delivered them. On weekends I interviewed people who’d stopped using Shipt. One of the things I wanted to know was what they’d liked about it when they <em>did</em> use it.</p>
+          <p>I was following what was happening to grocery prices, too. My bet was that as people became more price sensitive, showing them deals on things they already wanted would make a difference in whether they placed an order.</p>
+          <p>In our experiment with Deals For You V2, engagement with the shelf went up 91%. Orders per user went up 1.41%. That smaller number told me people actually ordered more often.</p>
+          <p>How much money did we save them? I’d still want to know who was planning to buy the coffee maker.</p>
+        </article>
+
+        <article id="running" aria-labelledby="running-title">
+          <p class="label">A personal experiment</p>
+          <h2 id="running-title">Joining a running club</h2>
+          <p>I once built a model to see how well I could predict depression from things like sleep, diet, exercise and social activity. Exercise and time spent with other people mattered quite a bit more to the model than I’d expected.</p>
+          <p>I could think of a perfectly good reason for that relationship to run in the other direction. If I were feeling depressed, how likely would I be to go out for a run with a bunch of strangers?</p>
+          <p>How much evidence would I need to publish a claim about cause and effect? A lot. How much would I need to give up one morning and see if I liked it?</p>
+          <p>I joined a running club the following week. I’m still a member.</p>
+        </article>
+
+        <article id="names" aria-labelledby="names-title">
+          <p class="label">A thought experiment</p>
+          <h2 id="names-title">The other five dogs</h2>
+          <p>There’s a wildfire getting close to an animal shelter. You have room in the van for one more kennel. One holds five dogs. The other holds one older dog who needs the extra space. Which kennel do you take?</p>
+          <p>In <em>Patterns of Choice</em>, I give you a chance to answer that question twice. In between, you get to name the older dog. You visit a few times. You bring a tennis ball.</p>
+          <p>What bothers me about the way I set this up is that I could have given any one of the other five dogs a name and a tennis ball.</p>
+          <p>How often does the person whose story I happen to know get the benefit of an exception I’d never think to make for anybody else?</p>
+          <a class="read" href="../patterns-of-choice/h8-demo.html">Try The Weight of a Name <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <a href="../">Dave Liu</a>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>

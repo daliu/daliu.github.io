@@ -4,9 +4,9 @@
   <title>Dave Liu — ML Research Engineer &amp; Senior Data Scientist</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Dave Liu built Meta Council, an AI-centric product management platform that helps teams decide what to build and why, then ship it.">
+  <meta name="description" content="Explore Dave Liu’s work and life in data, from machine learning projects and personal experiments to short fiction and essays.">
   <meta property="og:title" content="Dave Liu — ML Research Engineer &amp; Senior Data Scientist">
-  <meta property="og:description" content="Dave Liu built Meta Council, an AI-centric product management platform that helps teams decide what to build and why, then ship it.">
+  <meta property="og:description" content="Explore Dave Liu’s work and life in data, from machine learning projects and personal experiments to short fiction and essays.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://daliu.github.io/images/og-card.png">
   <meta property="og:url" content="https://daliu.github.io/">
@@ -123,12 +123,12 @@
   }
   .hero-link:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
   .hero-link.primary {
-      grid-column: span 2;
       --card-start: #0f766e;
       --card-end: #0d8176;
       border-color: rgba(101,255,224,0.48);
       font-weight: 700;
   }
+  .hero-link.writing { --card-start: #31543c; --card-end: #456449; }
   .hero-link.research { --card-start: #b45309; --card-end: #c2530d; }
   .hero-link.council { --card-start: #1d4ed8; --card-end: #2563b9; }
   .hero-link.trading { --card-start: #0e7490; --card-end: #0a788e; }
@@ -368,6 +368,9 @@
     0% { opacity: 0; transform: translateY(70%); }
     100% { opacity: 1; transform: translateY(0%); }
   }
+  @media screen and (max-width: 991px) {
+    .hero-links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  }
   @media screen and (max-width: 768px) {
     .col-sm-4, .col-sm-3 { text-align: center; margin: 15px 0; }
     .jumbotron h1 { font-size: 28px; }
@@ -377,12 +380,9 @@
     .year-markers { margin-left: 115px; }
     .word.t1 { font-size: 26px; }
     .word.t2 { font-size: 22px; }
-    .hero-links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-    .hero-link.primary { grid-column: span 2; }
   }
   @media screen and (max-width: 480px) {
     .hero-links { grid-template-columns: 1fr; }
-    .hero-link.primary { grid-column: auto; }
     .hero-link { min-height: 54px; }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -393,13 +393,14 @@
   html { caret-color: transparent; }
   input, textarea, select, [contenteditable] { caret-color: auto; }
   </style>
+  <link rel="stylesheet" href="css/site-nav.css">
 </head>
 <body id="myPage" data-spy="scroll" data-target=".navbar" data-offset="60">
 
 <nav class="navbar navbar-default navbar-fixed-top">
   <div class="container">
     <div class="navbar-header">
-      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar" aria-label="Toggle navigation" aria-controls="myNavbar">
         <span class="icon-bar"></span>
         <span class="icon-bar"></span>
         <span class="icon-bar"></span>
@@ -428,6 +429,7 @@
             <li><a href="#funfacts">Fun Facts</a></li>
           </ul>
         </li>
+        <li><a href="writing/">Writing</a></li>
         <li><a href="publications.html">Publications</a></li>
         <li class="dropdown">
           <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button">AutoTrader <span class="caret"></span></a>
@@ -454,9 +456,9 @@
 <div class="jumbotron text-center">
   <h1>Data About Dave</h1>
   <p>Because what kind of data scientist would I be if I didn't quantify myself?</p>
-  <p>I built <a href="https://meta-council.com" style="color:#fff; text-decoration:underline;">Meta Council</a> to help teams decide what to build and why, then ship it.</p>
   <div class="hero-links" aria-label="Featured projects and pages">
     <a href="portfolio.html" class="hero-link primary"><span class="fa fa-briefcase" aria-hidden="true"></span><span>View My Portfolio</span></a>
+    <a href="writing/" class="hero-link writing"><span class="fa fa-book" aria-hidden="true"></span><span>Philosophy / Writing</span></a>
     <a href="https://meta-council.com" class="hero-link council"><span class="fa fa-users" aria-hidden="true"></span><span>Meta Council</span></a>
     <a href="research/adaptive-domain-intelligence/" class="hero-link research"><span class="fa fa-flask" aria-hidden="true"></span><span>Adaptive Domain Intelligence</span></a>
     <a href="autotrader.html" class="hero-link trading"><span class="fa fa-line-chart" aria-hidden="true"></span><span>Explore AutoTrader</span></a>

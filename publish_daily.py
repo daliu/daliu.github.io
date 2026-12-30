@@ -967,6 +967,7 @@ def update_sitemap():
         {"loc": "https://daliu.github.io/portfolio.html", "priority": "0.9"},
         {"loc": "https://daliu.github.io/resume/", "priority": "0.8"},
         {"loc": "https://daliu.github.io/publications.html", "priority": "0.8"},
+        {"loc": "https://daliu.github.io/writing/", "priority": "0.8"},
         {"loc": "https://daliu.github.io/autotrader.html", "priority": "0.9"},
         {"loc": "https://daliu.github.io/health/", "priority": "0.7", "changefreq": "daily"},
         {"loc": "https://daliu.github.io/genomics/", "priority": "0.7"},

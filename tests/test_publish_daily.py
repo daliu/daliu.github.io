@@ -657,6 +657,7 @@ class TestUpdateSitemap:
         content = (tmp_path / "sitemap.xml").read_text()
         assert "daliu.github.io/" in content
         assert "portfolio.html" in content
+        assert content.count("<loc>https://daliu.github.io/writing/</loc>") == 1
         assert "autotrader.html" in content
         assert "health/" in content
 

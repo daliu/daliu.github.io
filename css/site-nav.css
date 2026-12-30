@@ -1,0 +1,18 @@
+/* Keep the fixed Bootstrap menu on one line as links are added. */
+@media (min-width: 1200px) {
+  .navbar .navbar-nav > li > a { padding-inline: 11px; }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+  .navbar .navbar-nav > li > a {
+    letter-spacing: 1px;
+    padding-inline: 10px;
+  }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+  .navbar .navbar-nav > li > a {
+    font-size: 12px;
+    letter-spacing: normal;
+    padding-inline: 7px;
+  }
+  .navbar .navbar-brand { letter-spacing: 1px; }
+}

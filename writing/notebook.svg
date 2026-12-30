@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>A notebook of fourteens, a fountain pen and an onion</title>
+  <defs>
+    <pattern id="hatch" width="4" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(27)">
+      <path stroke="#734326" stroke-width=".65" d="M0 0v5"/>
+    </pattern>
+    <pattern id="rule" width="170" height="19" patternUnits="userSpaceOnUse">
+      <path stroke="#bdbba7" stroke-width=".85" d="M0 0h170"/>
+    </pattern>
+    <path id="fourteen" stroke="#305345" stroke-width="1.7" d="M0 4l4-4-3 12M13 0l-6 7 9-1M14 3l-3 9"/>
+    <g id="row">
+      <use href="#fourteen"/>
+      <use href="#fourteen" transform="translate(26 0) rotate(3)"/>
+      <use href="#fourteen" transform="translate(53 1) skewX(-5)"/>
+      <use href="#fourteen" transform="translate(80 0) rotate(-5)"/>
+    </g>
+  </defs>
+
+  <!-- Cloth cover, stitched spine and ribbon -->
+  <g transform="rotate(-11 211 145)">
+    <path fill="#e7ddc4" d="M67 69Q130 48 211 74Q283 49 368 69L367 251Q293 235 220 254L200 253Q147 236 63 248Z"/>
+    <path fill="url(#hatch)" opacity=".7" d="M66 75H375V248Q309 235 227 251L188 249Q123 238 57 247Z"/>
+    <g stroke="#293e32" stroke-width="2">
+      <path fill="#285244" d="M52 57Q125 39 205 65Q264 43 350 57Q361 58 362 66V232Q363 239 356 239Q274 227 217 244Q206 251 194 244Q139 225 57 239Q49 239 49 232V64Q49 58 52 57Z"/>
+      <path fill="#ead9b4" d="M59 54Q137 36 205 64Q265 39 353 53V230Q275 219 206 240Q152 220 59 230Z"/>
+      <path fill="#fffaf0" d="M64 47Q141 33 205 61Q266 35 347 47L347 222Q274 210 205 235Q143 210 64 222Z"/>
+    </g>
+    <path fill="#f6efd9" d="M65 48Q131 36 204 62V233Q150 210 65 221Z"/>
+    <path fill="#dacba7" opacity=".65" d="M181 53L205 61L222 55L218 229L205 234L184 227Z"/>
+    <path stroke="#756b51" stroke-width="1.2" d="M205 63V233M199 63L197 227M212 62L211 229M61 226Q145 214 201 237M209 237Q275 214 351 226M349 57V208"/>
+    <path stroke="#ad9868" stroke-width=".9" stroke-dasharray="3 4" d="M206 66L205 228"/>
+    <path fill="url(#rule)" d="M78 60H187V205H78ZM225 60H333V205H225Z"/>
+    <path stroke="#b7825d" stroke-width=".8" d="M87 58V207M235 59V208"/>
+    <use href="#row" transform="translate(241 80) scale(.89)"/>
+    <use href="#row" transform="translate(239 99) scale(.91)"/>
+    <use href="#fourteen" transform="translate(240 119) scale(.93)"/>
+    <use href="#fourteen" transform="translate(265 119) scale(.92)"/>
+    <use href="#fourteen" transform="translate(242 157) scale(.89)"/>
+    <path stroke="#536554" stroke-width="1.4" d="M96 89q2-7 2 0q3-6 6-1t7-2q3-3 5 0l5-1m7 2q3-4 4 0t5-2q1-2 4 1l7-1m8-1q5-4 9 1t5 0M95 104l9-1 4-4q-2 9 7 4t9 0l5-1m8 2q4-5 7-1t5-1q5-4 8 0l10-1M97 123l4-5q-1 9 6 3l9-2 4 3 5-2m6 1q6-7 7 0t6-1l13 1M96 141q6-5 10-1l3 1 7-3 3 3 8-1"/>
+    <path fill="#b45832" stroke="#703e26" stroke-width="1.4" d="M154 218L164 220L161 264L156 257L149 262Z"/>
+    <path stroke="#da9865" d="M157 221L153 252"/>
+  </g>
+
+  <!-- Fountain pen -->
+  <g transform="translate(260 245) rotate(-58)">
+    <path fill="#725537" opacity=".2" d="M-6 6L39-4H194Q205 5 194 15H39Z"/>
+    <g stroke="#292e24" stroke-width="1.7">
+      <path fill="#d99d43" d="M0 0L22-8L38-5V5L22 8Z"/>
+      <path fill="#224439" d="M33-6L68-9H192Q207-8 208 0Q207 8 192 9H68L33 6Z"/>
+      <path fill="#193b32" d="M121-10H193Q206-10 208 0Q206 10 193 10H121Z"/>
+      <path fill="#edba5f" d="M120-10H126V10H120ZM129-10H132V10H129ZM61-9H66V9H61Z"/>
+      <path fill="#e9b967" d="M188-7Q196-7 196-3L194 1L148-1Q141 1 139-3Q139-6 145-6Z"/>
+      <circle cx="20" r="1.4" fill="#403520"/>
+      <path d="M0 0H19M27-4L33-2M27 4L33 2"/>
+    </g>
+    <path stroke="#789183" stroke-width="2" d="M71-5H114M37-3L55-5"/>
+  </g>
+
+  <!-- The onion from Ruth’s kitchen -->
+  <g transform="translate(11 121) rotate(-12 62 72)" stroke="#733b24">
+    <path fill="url(#hatch)" stroke="none" d="M21 119Q83 98 151 139Q98 156 42 144Z"/>
+    <path fill="#dd894f" stroke-width="2" d="M50 44C29 53 2 68 9 99Q15 131 62 138C93 140 125 120 123 87C122 56 85 55 72 38L61 11L56 24L44 12L52 33L37 29Z"/>
+    <path fill="#f4ba78" stroke="none" d="M51 48C22 68 19 116 59 134C41 105 49 62 58 43L62 41L52 23Z"/>
+    <path fill="url(#hatch)" stroke="none" d="M67 41C119 83 81 124 63 137Q117 134 123 94C128 61 84 51 67 41Z"/>
+    <path stroke-width="1.2" d="M50 44Q57 48 72 38M47 34L59 43M63 40L61 23M66 41L61 28M54 45C19 79 32 120 61 137M57 47C48 66 36 103 61 135M64 45C76 80 81 101 63 137M70 41C107 72 101 112 66 136M77 46C123 73 110 115 72 135M42 50C10 73 11 107 39 126M61 136Q54 144 57 150M65 138L67 149L73 153M62 138L61 145L64 150M68 138L76 145M59 137L50 144"/>
+    <path stroke="#ffdb98" stroke-width="2" d="M38 66Q26 84 31 97M52 63L48 77M23 75L21 82"/>
+  </g>
+</svg>

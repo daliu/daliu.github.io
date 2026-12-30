@@ -91,13 +91,14 @@
     footer { padding: 30px 0; text-align: center; color: var(--muted); font-size: 13px; }
     footer a { color: var(--teal); }
   </style>
+  <link rel="stylesheet" href="../css/site-nav.css">
 </head>
 <body>
 
 <nav class="navbar navbar-default navbar-fixed-top">
   <div class="container">
     <div class="navbar-header">
-      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar" aria-label="Toggle navigation" aria-controls="myNavbar">
         <span class="icon-bar"></span>
         <span class="icon-bar"></span>
         <span class="icon-bar"></span>
@@ -120,6 +121,7 @@
             <li class="active"><a href="./">Now</a></li>
           </ul>
         </li>
+        <li><a href="../writing/">Writing</a></li>
         <li><a href="../publications.html">Publications</a></li>
         <li class="dropdown">
           <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button">AutoTrader <span class="caret"></span></a>
@@ -152,7 +154,7 @@
 
   <h2>Currently working on</h2>
   <div class="card">
-    <p>I built <strong><a href="https://meta-council.com">Meta Council</a></strong> to help teams decide what to build and why, then ship it. It&rsquo;s an AI-centric product management platform where teams compare ways to solve a customer problem, choose a first release and coordinate the work of people and AI agents through launch. <a href="../research/meta-council-paper.pdf">Research paper</a>.</p>
+    <p><strong><a href="https://meta-council.com">Meta Council</a></strong> — I&rsquo;m building an AI product management platform that helps teams work out which customer problem to solve, compare solutions and ship a first release. <a href="../research/meta-council-paper.pdf">Research paper</a>.</p>
   </div>
   <div class="card">
     <p><strong>Behavioral health</strong> — I&rsquo;m the lead AI engineer at a Series A startup. I deployed a large language model that checks charts against quality audit criteria and cites the passages clinicians use to make the final call. I compare changes against clinician-reviewed cases before release.</p>
