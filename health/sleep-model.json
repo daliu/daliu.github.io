@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-30T14:00:13.973277",
-  "n": 71,
+  "updated": "2026-12-30T21:00:21.213622",
+  "n": 70,
   "bedtime": {
-    "recommended_norm": 6.2,
-    "recommended_label": "12:12 AM",
+    "recommended_norm": 6.11,
+    "recommended_label": "12:07 AM",
     "kind": "earlier-is-better",
     "monotonic_earlier_better": true,
     "ci_label": "11:10 PM \u2013 12:36 AM",
-    "median_label": "2:08 AM",
-    "pct10_label": "12:12 AM",
-    "pct90_label": "4:02 AM",
+    "median_label": "2:17 AM",
+    "pct10_label": "12:07 AM",
+    "pct90_label": "4:03 AM",
     "stats": {
       "sleep_score": {
         "kind": "linear",
-        "cv_r2": 0.0,
+        "cv_r2": -0.004,
         "r": -0.36,
         "p": 0.0022,
-        "per_hour_earlier": 2.03
+        "per_hour_earlier": 2.04
       },
       "sleep_hours": {
         "kind": "linear",
-        "cv_r2": 0.259,
-        "r": -0.59,
+        "cv_r2": 0.268,
+        "r": -0.6,
         "p": 0.0,
         "per_hour_earlier": 0.47
       },
       "battery": {
         "kind": "linear",
-        "cv_r2": -0.173,
+        "cv_r2": -0.163,
         "r": -0.01,
-        "p": 0.9627,
-        "per_hour_earlier": 0.04
+        "p": 0.9597,
+        "per_hour_earlier": 0.05
       }
     },
     "pred_at_recommended": {
-      "sleep_score": 78.3,
+      "sleep_score": 78.6,
       "sleep_hours": 7.6,
-      "battery": 74.3
+      "battery": 74.4
     },
     "pred_at_median": {
-      "sleep_score": 74.4,
-      "sleep_hours": 6.7,
-      "battery": 74.2
+      "sleep_score": 74.1,
+      "sleep_hours": 6.6,
+      "battery": 74.3
     }
   },
   "exercise": {
     "effect_r": {
       "prior_day_load": {
-        "sleep_score": -0.01,
-        "sleep_hours": 0.02,
-        "battery": -0.02
+        "sleep_score": 0.03,
+        "sleep_hours": 0.07,
+        "battery": -0.01
       },
       "weekly_frequency": {
         "sleep_score": -0.03,
-        "sleep_hours": -0.28,
-        "battery": 0.22
+        "sleep_hours": -0.27,
+        "battery": 0.23
       }
     },
     "typical_weekly_freq": 1,
