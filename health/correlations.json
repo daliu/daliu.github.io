@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-31T21:00:09.532930",
+  "updated": "2027-01-01T08:00:08.164357",
   "date_range": {
     "start": "2026-01-12",
-    "end": "2026-12-31",
-    "days": 268
+    "end": "2027-01-01",
+    "days": 269
   },
   "baseline": {
     "avg_body_battery": 39.5,
     "avg_stress": 28.3,
-    "sleep_score": 74.4,
+    "sleep_score": 74.5,
     "sleep_hours": 6.7
   },
   "day_of_week": {
@@ -53,12 +53,12 @@
       "sample_size": 37
     },
     "Fri": {
-      "battery": 39.3,
-      "stress": 29.9,
-      "sleep_score": 71.4,
-      "sleep_hours": 6.6,
-      "steps": 7359.5,
-      "sample_size": 41
+      "battery": 39.2,
+      "stress": 29.8,
+      "sleep_score": 72.1,
+      "sleep_hours": 6.7,
+      "steps": 7269.1,
+      "sample_size": 42
     },
     "Sat": {
       "battery": 30.8,
@@ -71,11 +71,11 @@
   },
   "activity_levels": {
     "rest_day": {
-      "battery": 44.1,
-      "battery_delta": 4.6,
+      "battery": 44.0,
+      "battery_delta": 4.5,
       "stress": 28.4,
-      "sleep": 73.3,
-      "sample_size": 118
+      "sleep": 73.6,
+      "sample_size": 119
     },
     "light": {
       "battery": 39.5,
@@ -112,19 +112,19 @@
     "exercise": {
       "+1d": {
         "battery": 37.8,
-        "battery_delta": -2.6,
+        "battery_delta": -2.5,
         "stress": 28.4,
         "sample_size": 88
       },
       "+2d": {
         "battery": 37.4,
-        "battery_delta": -3.2,
+        "battery_delta": -3.1,
         "stress": 26.9,
         "sample_size": 88
       },
       "+3d": {
         "battery": 38.2,
-        "battery_delta": -2.0,
+        "battery_delta": -1.9,
         "stress": 27.3,
         "sample_size": 88
       }
@@ -138,7 +138,7 @@
       },
       "+2d": {
         "battery": 43.4,
-        "battery_delta": 4.3,
+        "battery_delta": 4.4,
         "stress": 25.6,
         "sample_size": 28
       },
@@ -164,7 +164,7 @@
       },
       "+3d": {
         "battery": 37.5,
-        "battery_delta": -2.5,
+        "battery_delta": -2.4,
         "stress": 29.2,
         "sample_size": 47
       }
@@ -184,7 +184,7 @@
       },
       "+3d": {
         "battery": 36.2,
-        "battery_delta": -3.5,
+        "battery_delta": -3.4,
         "stress": 36.4,
         "sample_size": 10
       }
@@ -194,7 +194,7 @@
     "no_streak": {
       "battery": 40.3,
       "stress": 28.2,
-      "sample_size": 180
+      "sample_size": 181
     },
     "1-2_days": {
       "battery": 36.3,
@@ -219,9 +219,9 @@
       "sample_size": 47
     },
     "good": {
-      "next_day_battery": 40.8,
+      "next_day_battery": 40.7,
       "next_day_stress": 27.8,
-      "sample_size": 131
+      "sample_size": 132
     },
     "fair": {
       "next_day_battery": 38.5,
@@ -247,7 +247,7 @@
     },
     {
       "type": "exercise_recovery",
-      "text": "Active days (10K+ steps) lower next-day battery by 2.6",
+      "text": "Active days (10K+ steps) lower next-day battery by 2.5",
       "impact": "negative"
     }
   ]
