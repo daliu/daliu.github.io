@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T14:00:14.751485",
+  "updated": "2026-12-31T21:00:12.280584",
   "n": 70,
   "bedtime": {
     "recommended_norm": 6.11,
@@ -13,48 +13,48 @@
     "stats": {
       "sleep_score": {
         "kind": "linear",
-        "cv_r2": 0.0,
-        "r": -0.35,
-        "p": 0.0027,
-        "per_hour_earlier": 1.97
+        "cv_r2": 0.022,
+        "r": -0.41,
+        "p": 0.0004,
+        "per_hour_earlier": 2.53
       },
       "sleep_hours": {
         "kind": "linear",
-        "cv_r2": 0.276,
-        "r": -0.6,
+        "cv_r2": 0.316,
+        "r": -0.63,
         "p": 0.0,
-        "per_hour_earlier": 0.47
+        "per_hour_earlier": 0.52
       },
       "battery": {
         "kind": "linear",
-        "cv_r2": -0.147,
-        "r": 0.01,
-        "p": 0.9096,
-        "per_hour_earlier": -0.11
+        "cv_r2": -0.148,
+        "r": -0.02,
+        "p": 0.839,
+        "per_hour_earlier": 0.2
       }
     },
     "pred_at_recommended": {
-      "sleep_score": 78.4,
-      "sleep_hours": 7.6,
-      "battery": 74.3
+      "sleep_score": 79.0,
+      "sleep_hours": 7.7,
+      "battery": 74.6
     },
     "pred_at_median": {
-      "sleep_score": 73.8,
+      "sleep_score": 73.0,
       "sleep_hours": 6.5,
-      "battery": 74.5
+      "battery": 74.1
     }
   },
   "exercise": {
     "effect_r": {
       "prior_day_load": {
-        "sleep_score": 0.01,
-        "sleep_hours": 0.07,
-        "battery": -0.01
+        "sleep_score": 0.03,
+        "sleep_hours": 0.08,
+        "battery": -0.0
       },
       "weekly_frequency": {
-        "sleep_score": -0.04,
-        "sleep_hours": -0.29,
-        "battery": 0.24
+        "sleep_score": -0.11,
+        "sleep_hours": -0.32,
+        "battery": 0.21
       }
     },
     "typical_weekly_freq": 1,
