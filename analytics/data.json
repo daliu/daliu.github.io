@@ -5,8 +5,8 @@
   },
   "site_status": "ok",
   "date_range": {
-    "start": "2026-10-04",
-    "end": "2027-01-01"
+    "start": "2026-10-05",
+    "end": "2027-01-02"
   },
   "windows": {
     "main_days": 90,
@@ -18,13 +18,13 @@
     "days_with_data": 5
   },
   "totals": {
-    "total_users": 78,
-    "total_sessions": 83,
-    "total_pageviews": 110,
-    "total_engaged_sessions": 16,
-    "engagement_rate": 0.1928,
-    "avg_session_duration_seconds": 30.4,
-    "bounce_rate": 0.8072
+    "total_users": 95,
+    "total_sessions": 100,
+    "total_pageviews": 127,
+    "total_engaged_sessions": 17,
+    "engagement_rate": 0.17,
+    "avg_session_duration_seconds": 25.8,
+    "bounce_rate": 0.83
   },
   "daily": [
     {
@@ -69,36 +69,36 @@
     },
     {
       "date": "2027-01-01",
-      "users": 5,
-      "sessions": 5,
-      "pageviews": 6,
-      "new_users": 5,
-      "avg_session_duration": 3.4,
-      "bounce_rate": 0.8,
-      "engaged_sessions": 1
+      "users": 22,
+      "sessions": 22,
+      "pageviews": 23,
+      "new_users": 21,
+      "avg_session_duration": 3.3,
+      "bounce_rate": 0.9091,
+      "engaged_sessions": 2
     }
   ],
   "pages": [
     {
       "path": "/",
       "title": "Dave Liu \u2014 ML Research Engineer & Senior Data Scientist",
-      "pageviews": 45,
-      "users": 41,
-      "avg_time_on_page": 50.6,
-      "sessions": 43,
+      "pageviews": 55,
+      "users": 51,
+      "avg_time_on_page": 41.6,
+      "sessions": 53,
       "engaged": 9,
-      "engagement_rate": 0.209,
+      "engagement_rate": 0.17,
       "class": "mixed"
     },
     {
       "path": "/health/",
       "title": "Health Dashboard \u2014 Dave Liu",
-      "pageviews": 13,
+      "pageviews": 14,
       "users": 8,
       "avg_time_on_page": 4.2,
-      "sessions": 11,
+      "sessions": 12,
       "engaged": 5,
-      "engagement_rate": 0.455,
+      "engagement_rate": 0.417,
       "class": "human"
     },
     {
@@ -157,6 +157,17 @@
       "class": "mixed"
     },
     {
+      "path": "/autotrader/daily/",
+      "title": "Research Archive \u2014 MoneySignals",
+      "pageviews": 3,
+      "users": 3,
+      "avg_time_on_page": 0.0,
+      "sessions": 3,
+      "engaged": 0,
+      "engagement_rate": 0.0,
+      "class": "automated"
+    },
+    {
       "path": "/health/badges/",
       "title": "Health Badges \u2014 Dave Liu",
       "pageviews": 2,
@@ -201,17 +212,6 @@
       "class": "human"
     },
     {
-      "path": "/autotrader/daily/",
-      "title": "Research Archive \u2014 MoneySignals",
-      "pageviews": 2,
-      "users": 2,
-      "avg_time_on_page": 0.0,
-      "sessions": 2,
-      "engaged": 0,
-      "engagement_rate": 0.0,
-      "class": "automated"
-    },
-    {
       "path": "/analytics/",
       "title": "Site Analytics \u2014 Dave Liu",
       "pageviews": 1,
@@ -232,6 +232,17 @@
       "engaged": 0,
       "engagement_rate": 0.0,
       "class": "automated"
+    },
+    {
+      "path": "/autotrader/blog/2026-09-08.html",
+      "title": "AI & Semiconductor Surge Dominates \u2014 MoneySignals \u00b7 September 8, 2026",
+      "pageviews": 1,
+      "users": 1,
+      "avg_time_on_page": 21.7,
+      "sessions": 1,
+      "engaged": 1,
+      "engagement_rate": 1.0,
+      "class": "human"
     },
     {
       "path": "/autotrader/blog/2026-10-29.html",
@@ -267,8 +278,8 @@
       "class": "automated"
     },
     {
-      "path": "/autotrader/daily/2026-09-30.html",
-      "title": "Archived Report \u2014 Sep 30, 2026 \u2014 MoneySignals",
+      "path": "/autotrader/blog/2026-12-30.html",
+      "title": "Research evidence and economic schedules \u2014 MoneySignals \u00b7 December 30, 2026",
       "pageviews": 1,
       "users": 1,
       "avg_time_on_page": 0.0,
@@ -278,19 +289,8 @@
       "class": "automated"
     },
     {
-      "path": "/autotrader/daily/2026-11-20.html",
-      "title": "Archived Report \u2014 Nov 20, 2026 \u2014 MoneySignals",
-      "pageviews": 1,
-      "users": 1,
-      "avg_time_on_page": 0.0,
-      "sessions": 1,
-      "engaged": 0,
-      "engagement_rate": 0.0,
-      "class": "automated"
-    },
-    {
-      "path": "/autotrader/daily/2026-12-14.html",
-      "title": "Archived Report \u2014 Dec 14, 2026 \u2014 MoneySignals",
+      "path": "/autotrader/daily/2026-09-10.html",
+      "title": "Daily Update \u2014 Sep 10, 2026 \u2014 MoneySignals",
       "pageviews": 1,
       "users": 1,
       "avg_time_on_page": 0.0,
@@ -304,10 +304,10 @@
     {
       "source": "Direct",
       "medium": "\u2014",
-      "sessions": 72,
-      "users": 69,
-      "engaged": 10,
-      "engagement_rate": 0.139,
+      "sessions": 89,
+      "users": 85,
+      "engaged": 11,
+      "engagement_rate": 0.124,
       "class": "automated"
     },
     {
@@ -359,55 +359,60 @@
   "devices": [
     {
       "category": "desktop",
-      "sessions": 74,
-      "percentage": 89.2
+      "sessions": 90,
+      "percentage": 90.0
     },
     {
       "category": "mobile",
-      "sessions": 9,
-      "percentage": 10.8
+      "sessions": 10,
+      "percentage": 10.0
     }
   ],
   "browsers": [
     {
       "browser": "Chrome",
-      "sessions": 78,
-      "percentage": 94.0
+      "sessions": 95,
+      "percentage": 95.0
     },
     {
       "browser": "Android Webview",
       "sessions": 2,
-      "percentage": 2.4
+      "percentage": 2.0
     },
     {
       "browser": "Firefox",
       "sessions": 1,
-      "percentage": 1.2
+      "percentage": 1.0
     },
     {
       "browser": "Safari",
       "sessions": 1,
-      "percentage": 1.2
+      "percentage": 1.0
     },
     {
       "browser": "Safari (in-app)",
       "sessions": 1,
-      "percentage": 1.2
+      "percentage": 1.0
     }
   ],
   "countries": [
     {
       "country": "United States",
-      "sessions": 37,
-      "users": 29
+      "sessions": 40,
+      "users": 31
     },
     {
       "country": "Singapore",
-      "sessions": 24,
-      "users": 24
+      "sessions": 33,
+      "users": 33
     },
     {
       "country": "France",
+      "sessions": 6,
+      "users": 6
+    },
+    {
+      "country": "Hong Kong",
       "sessions": 4,
       "users": 4
     },
@@ -417,22 +422,17 @@
       "users": 3
     },
     {
+      "country": "United Kingdom",
+      "sessions": 3,
+      "users": 3
+    },
+    {
       "country": "Germany",
       "sessions": 2,
       "users": 2
     },
     {
-      "country": "Hong Kong",
-      "sessions": 2,
-      "users": 2
-    },
-    {
       "country": "Japan",
-      "sessions": 2,
-      "users": 2
-    },
-    {
-      "country": "United Kingdom",
       "sessions": 2,
       "users": 2
     },
@@ -473,8 +473,8 @@
     }
   ],
   "user_types": {
-    "new": 74,
-    "returning": 6
+    "new": 90,
+    "returning": 9
   },
   "hourly": [
     {
@@ -491,19 +491,19 @@
     },
     {
       "hour": 3,
-      "pageviews": 2
-    },
-    {
-      "hour": 4,
       "pageviews": 3
     },
     {
-      "hour": 5,
+      "hour": 4,
       "pageviews": 5
     },
     {
+      "hour": 5,
+      "pageviews": 6
+    },
+    {
       "hour": 6,
-      "pageviews": 1
+      "pageviews": 2
     },
     {
       "hour": 7,
@@ -511,7 +511,7 @@
     },
     {
       "hour": 8,
-      "pageviews": 10
+      "pageviews": 12
     },
     {
       "hour": 9,
@@ -523,7 +523,7 @@
     },
     {
       "hour": 11,
-      "pageviews": 1
+      "pageviews": 3
     },
     {
       "hour": 12,
@@ -535,11 +535,11 @@
     },
     {
       "hour": 14,
-      "pageviews": 1
+      "pageviews": 3
     },
     {
       "hour": 15,
-      "pageviews": 4
+      "pageviews": 5
     },
     {
       "hour": 16,
@@ -551,7 +551,7 @@
     },
     {
       "hour": 18,
-      "pageviews": 0
+      "pageviews": 1
     },
     {
       "hour": 19,
@@ -559,28 +559,28 @@
     },
     {
       "hour": 20,
-      "pageviews": 2
+      "pageviews": 3
     },
     {
       "hour": 21,
-      "pageviews": 5
+      "pageviews": 6
     },
     {
       "hour": 22,
-      "pageviews": 2
+      "pageviews": 3
     },
     {
       "hour": 23,
-      "pageviews": 3
+      "pageviews": 4
     }
   ],
   "quality": {
-    "engaged_sessions": 16,
-    "non_engaged_sessions": 67,
-    "likely_automated_sessions": 38,
-    "likely_human_sessions": 45,
-    "automated_pct": 45.8,
-    "est_human_users": 37,
+    "engaged_sessions": 17,
+    "non_engaged_sessions": 83,
+    "likely_automated_sessions": 50,
+    "likely_human_sessions": 50,
+    "automated_pct": 50.0,
+    "est_human_users": 41,
     "thresholds": {
       "human": 0.4,
       "mixed": 0.15
@@ -589,33 +589,43 @@
   "country_quality": [
     {
       "country": "United States",
-      "sessions": 37,
+      "sessions": 40,
       "engaged": 8,
-      "users": 29,
-      "pageviews": 63,
-      "avg_duration": 63.0,
-      "engagement_rate": 0.216,
+      "users": 31,
+      "pageviews": 66,
+      "avg_duration": 58.5,
+      "engagement_rate": 0.2,
       "class": "mixed"
     },
     {
       "country": "Singapore",
-      "sessions": 24,
-      "engaged": 3,
-      "users": 24,
-      "pageviews": 24,
-      "avg_duration": 2.8,
-      "engagement_rate": 0.125,
+      "sessions": 33,
+      "engaged": 4,
+      "users": 33,
+      "pageviews": 33,
+      "avg_duration": 2.9,
+      "engagement_rate": 0.121,
       "class": "automated"
     },
     {
       "country": "France",
-      "sessions": 4,
+      "sessions": 6,
       "engaged": 0,
-      "users": 4,
-      "pageviews": 4,
-      "avg_duration": 3.7,
+      "users": 6,
+      "pageviews": 6,
+      "avg_duration": 3.4,
       "engagement_rate": 0.0,
       "class": "automated"
+    },
+    {
+      "country": "Hong Kong",
+      "sessions": 4,
+      "engaged": 1,
+      "users": 4,
+      "pageviews": 4,
+      "avg_duration": 6.6,
+      "engagement_rate": 0.25,
+      "class": "mixed"
     },
     {
       "country": "Ukraine",
@@ -628,6 +638,16 @@
       "class": "mixed"
     },
     {
+      "country": "United Kingdom",
+      "sessions": 3,
+      "engaged": 0,
+      "users": 3,
+      "pageviews": 3,
+      "avg_duration": 2.0,
+      "engagement_rate": 0.0,
+      "class": "automated"
+    },
+    {
       "country": "Germany",
       "sessions": 2,
       "engaged": 0,
@@ -638,32 +658,12 @@
       "class": "automated"
     },
     {
-      "country": "Hong Kong",
-      "sessions": 2,
-      "engaged": 1,
-      "users": 2,
-      "pageviews": 2,
-      "avg_duration": 8.5,
-      "engagement_rate": 0.5,
-      "class": "human"
-    },
-    {
       "country": "Japan",
       "sessions": 2,
       "engaged": 0,
       "users": 2,
       "pageviews": 2,
       "avg_duration": 0.0,
-      "engagement_rate": 0.0,
-      "class": "automated"
-    },
-    {
-      "country": "United Kingdom",
-      "sessions": 2,
-      "engaged": 0,
-      "users": 2,
-      "pageviews": 2,
-      "avg_duration": 1.9,
       "engagement_rate": 0.0,
       "class": "automated"
     },
@@ -883,27 +883,27 @@
         6,
         0,
         0,
+        1,
+        2,
+        1,
+        1,
+        0,
+        2,
         0,
         0,
+        2,
         0,
         0,
+        2,
+        1,
         0,
         0,
+        1,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        1,
+        1,
+        1,
+        1
       ],
       [
         0,
@@ -939,8 +939,8 @@
       "United States",
       "Singapore",
       "France",
-      "Ukraine",
-      "Germany"
+      "Hong Kong",
+      "Ukraine"
     ],
     "matrix": [
       [
@@ -948,8 +948,8 @@
         0,
         0,
         1,
-        2,
-        2,
+        3,
+        3,
         1,
         2,
         1,
@@ -967,32 +967,58 @@
         1,
         2,
         0,
-        1
+        2
       ],
       [
         4,
         1,
         0,
         1,
-        1,
-        1,
-        0,
-        0,
-        6,
-        1,
         2,
         1,
         0,
         0,
-        0,
+        8,
         1,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
         1,
         1,
         0,
         2,
+        1,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
         0,
         0,
         1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
         0
       ],
       [
@@ -1002,9 +1028,8 @@
         0,
         0,
         0,
+        1,
         0,
-        0,
-        2,
         0,
         1,
         0,
@@ -1014,6 +1039,7 @@
         0,
         0,
         0,
+        1,
         0,
         0,
         0,
@@ -1046,32 +1072,6 @@
         0,
         0,
         0
-      ],
-      [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1
       ]
     ],
     "metric": "sessions"
@@ -1081,17 +1081,26 @@
       "lat": 1.2899175,
       "lng": 103.8519072,
       "label": "Singapore, Singapore",
-      "sessions": 24,
-      "users": 24,
-      "engaged": 3,
-      "engagement_rate": 0.125
+      "sessions": 33,
+      "users": 33,
+      "engaged": 4,
+      "engagement_rate": 0.121
     },
     {
       "lat": 43.0622536,
       "lng": -88.3123889,
       "label": "Waukesha, United States",
-      "sessions": 7,
-      "users": 7,
+      "sessions": 8,
+      "users": 8,
+      "engaged": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "lat": 48.8841522,
+      "lng": 2.2368863,
+      "label": "Puteaux, France",
+      "sessions": 6,
+      "users": 6,
       "engaged": 0,
       "engagement_rate": 0.0
     },
@@ -1105,18 +1114,18 @@
       "engagement_rate": 0.5
     },
     {
-      "lat": 48.8841522,
-      "lng": 2.2368863,
-      "label": "Puteaux, France",
-      "sessions": 4,
-      "users": 4,
-      "engaged": 0,
-      "engagement_rate": 0.0
-    },
-    {
       "lat": 36.7954163,
       "lng": -79.4941946,
       "label": "Flint Hill, United States",
+      "sessions": 4,
+      "users": 4,
+      "engaged": 1,
+      "engagement_rate": 0.25
+    },
+    {
+      "lat": 22.3193,
+      "lng": 114.1694,
+      "label": "Hong Kong",
       "sessions": 4,
       "users": 4,
       "engaged": 1,
@@ -1159,6 +1168,24 @@
       "engagement_rate": 0.0
     },
     {
+      "lat": 32.2228765,
+      "lng": -110.974847,
+      "label": "Tucson, United States",
+      "sessions": 2,
+      "users": 1,
+      "engaged": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "lat": 41.8755616,
+      "lng": -87.6244212,
+      "label": "Chicago, United States",
+      "sessions": 2,
+      "users": 2,
+      "engaged": 0,
+      "engagement_rate": 0.0
+    },
+    {
       "lat": 41.3747744,
       "lng": -83.6513229,
       "label": "Bowling Green, United States",
@@ -1186,13 +1213,13 @@
       "engagement_rate": 0.0
     },
     {
-      "lat": 22.3193,
-      "lng": 114.1694,
-      "label": "Hong Kong",
+      "lat": 55.3781,
+      "lng": -3.436,
+      "label": "United Kingdom",
       "sessions": 2,
       "users": 2,
-      "engaged": 1,
-      "engagement_rate": 0.5
+      "engaged": 0,
+      "engagement_rate": 0.0
     },
     {
       "lat": 36.0663249,
@@ -1285,15 +1312,6 @@
       "engagement_rate": 0.0
     },
     {
-      "lat": 55.3781,
-      "lng": -3.436,
-      "label": "United Kingdom",
-      "sessions": 1,
-      "users": 1,
-      "engaged": 0,
-      "engagement_rate": 0.0
-    },
-    {
       "lat": 52.858059,
       "lng": -2.2511202,
       "label": "Eccleshall, United Kingdom",
@@ -1306,15 +1324,6 @@
       "lat": 30.6913462,
       "lng": -88.0437509,
       "label": "Mobile, United States",
-      "sessions": 1,
-      "users": 1,
-      "engaged": 0,
-      "engagement_rate": 0.0
-    },
-    {
-      "lat": 32.2228765,
-      "lng": -110.974847,
-      "label": "Tucson, United States",
       "sessions": 1,
       "users": 1,
       "engaged": 0,
@@ -1337,15 +1346,6 @@
       "users": 1,
       "engaged": 0,
       "engagement_rate": 0.0
-    },
-    {
-      "lat": 41.8755616,
-      "lng": -87.6244212,
-      "label": "Chicago, United States",
-      "sessions": 1,
-      "users": 1,
-      "engaged": 0,
-      "engagement_rate": 0.0
     }
   ],
   "trends": {},
@@ -1354,8 +1354,8 @@
     "version": 1,
     "status": "ok",
     "date_range": {
-      "start": "2026-10-04",
-      "end": "2027-01-01"
+      "start": "2026-10-05",
+      "end": "2027-01-02"
     },
     "unique_browsers": 0,
     "events": 0,
@@ -1369,6 +1369,6 @@
     },
     "definition": "GA4 totalUsers for opted-in online cm_ game events; approximate browsers, not people or IPs. QA events excluded."
   },
-  "updated": "2027-01-01T14:14:35Z",
-  "site_updated": "2027-01-01T14:14:35Z"
+  "updated": "2027-01-02T12:50:21Z",
+  "site_updated": "2027-01-02T12:50:21Z"
 }
